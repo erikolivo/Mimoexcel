@@ -78649,6 +78649,73 @@
           },
           "periodo": 2,
           "estado_detalle": "Second Half"
+        },
+        {
+          "minuto": "76'",
+          "goles_local": 2,
+          "goles_visitante": 0,
+          "stats_local": {
+            "foulsCommitted": "14",
+            "yellowCards": "1",
+            "redCards": "0",
+            "offsides": "0",
+            "wonCorners": "7",
+            "saves": "6",
+            "possessionPct": "42.7",
+            "totalShots": "14",
+            "shotsOnTarget": "7",
+            "shotPct": "0.5",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "1",
+            "accuratePasses": "178",
+            "totalPasses": "259",
+            "passPct": "0.7",
+            "accurateCrosses": "2",
+            "totalCrosses": "13",
+            "crossPct": "0.2",
+            "totalLongBalls": "40",
+            "accurateLongBalls": "16",
+            "longballPct": "0.4",
+            "blockedShots": "2",
+            "effectiveTackles": "10",
+            "totalTackles": "11",
+            "tacklePct": "0.9",
+            "interceptions": "6",
+            "effectiveClearance": "23",
+            "totalClearance": "23"
+          },
+          "stats_visitante": {
+            "foulsCommitted": "6",
+            "yellowCards": "1",
+            "redCards": "0",
+            "offsides": "1",
+            "wonCorners": "7",
+            "saves": "5",
+            "possessionPct": "57.3",
+            "totalShots": "14",
+            "shotsOnTarget": "6",
+            "shotPct": "0.4",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "0",
+            "accuratePasses": "254",
+            "totalPasses": "346",
+            "passPct": "0.7",
+            "accurateCrosses": "7",
+            "totalCrosses": "17",
+            "crossPct": "0.4",
+            "totalLongBalls": "64",
+            "accurateLongBalls": "24",
+            "longballPct": "0.4",
+            "blockedShots": "1",
+            "effectiveTackles": "11",
+            "totalTackles": "15",
+            "tacklePct": "0.7",
+            "interceptions": "17",
+            "effectiveClearance": "14",
+            "totalClearance": "14"
+          },
+          "periodo": 2,
+          "estado_detalle": "Second Half"
         }
       ],
       "alertas_enviadas": [],
@@ -78865,6 +78932,15 @@
           "stats_visitante": {},
           "periodo": 2,
           "estado_detalle": "Second Half"
+        },
+        {
+          "minuto": "76'",
+          "goles_local": 1,
+          "goles_visitante": 1,
+          "stats_local": {},
+          "stats_visitante": {},
+          "periodo": 2,
+          "estado_detalle": "Second Half"
         }
       ],
       "alertas_enviadas": [],
@@ -79072,6 +79148,15 @@
           "stats_visitante": {},
           "periodo": 2,
           "estado_detalle": "Second Half"
+        },
+        {
+          "minuto": "82'",
+          "goles_local": 2,
+          "goles_visitante": 1,
+          "stats_local": {},
+          "stats_visitante": {},
+          "periodo": 2,
+          "estado_detalle": "Second Half"
         }
       ],
       "alertas_enviadas": [],
@@ -79225,6 +79310,15 @@
           "stats_visitante": {},
           "periodo": 1,
           "estado_detalle": "Halftime"
+        },
+        {
+          "minuto": "46'",
+          "goles_local": 0,
+          "goles_visitante": 0,
+          "stats_local": {},
+          "stats_visitante": {},
+          "periodo": 2,
+          "estado_detalle": "In Progress"
         }
       ],
       "alertas_enviadas": [],
@@ -79324,6 +79418,15 @@
           "stats_visitante": {},
           "periodo": 1,
           "estado_detalle": "First Half"
+        },
+        {
+          "minuto": "37'",
+          "goles_local": 0,
+          "goles_visitante": 0,
+          "stats_local": {},
+          "stats_visitante": {},
+          "periodo": 1,
+          "estado_detalle": "In Progress"
         }
       ],
       "alertas_enviadas": [],
