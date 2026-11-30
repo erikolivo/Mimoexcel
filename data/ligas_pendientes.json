@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "ligas": [
     {
       "pais": "",
       "liga": "NCAAW Soccer",
       "liga_id": "5499",
-      "veces_visto": 5375,
+      "veces_visto": 5383,
       "ejemplo_partido": "Jacksonville Dolphins vs South Carolina State SOUTH CAROLINA STATE BULLDOGS",
       "fixture_id": "401900232",
-      "ultimo_visto": "2026-11-27"
+      "ultimo_visto": "2026-11-30"
     },
     {
       "pais": "",
       "liga": "NCAAM Soccer",
       "liga_id": "5487",
-      "veces_visto": 4436,
+      "veces_visto": 4437,
       "ejemplo_partido": "Long Island University Sharks vs Lafayette Leopards",
       "fixture_id": "401902569",
-      "ultimo_visto": "2026-11-19"
+      "ultimo_visto": "2026-11-30"
     },
     {
       "pais": "",
@@ -41,10 +41,10 @@
       "pais": "",
       "liga": "Women's International Friendly",
       "liga_id": "3923",
-      "veces_visto": 824,
+      "veces_visto": 828,
       "ejemplo_partido": "China vs Vietnam",
       "fixture_id": "401916262",
-      "ultimo_visto": "2026-11-29"
+      "ultimo_visto": "2026-11-30"
     },
     {
       "pais": "",
@@ -1605,6 +1605,15 @@
     },
     {
       "pais": "",
+      "liga": "FIFA U-17 World Cup, Round of 32",
+      "liga_id": "5697",
+      "veces_visto": 8,
+      "ejemplo_partido": "Croatia U17 vs Uruguay U17",
+      "fixture_id": "401937028",
+      "ultimo_visto": "2026-11-30"
+    },
+    {
+      "pais": "",
       "liga": "AFCON Qualifying, Group E",
       "liga_id": "8315",
       "veces_visto": 6,
@@ -1790,15 +1799,6 @@
       "veces_visto": 1,
       "ejemplo_partido": "Congo DR vs Equatorial Guinea",
       "fixture_id": "401920055",
-      "ultimo_visto": "2026-09-24"
-    },
-    {
-      "pais": "",
-      "liga": "AFCON Qualifying, 2027 Africa Cup of Nations Qualifying - Group D",
-      "liga_id": "8315",
-      "veces_visto": 1,
-      "ejemplo_partido": "Libya vs Botswana",
-      "fixture_id": "401920056",
       "ultimo_visto": "2026-09-24"
     }
   ]
