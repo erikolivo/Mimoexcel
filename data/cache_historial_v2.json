@@ -28361,7 +28361,7 @@
     ]
   },
   "v3|17974|all": {
-    "fecha_cache": "2026-11-26T11:30:05.806893",
+    "fecha_cache": "2026-12-01T11:30:06.242665",
     "historial": [
       {
         "id": "489296",
@@ -28572,6 +28572,16 @@
         "resultado": "V",
         "rival_id": "6649",
         "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873570",
+        "fecha": "2026-11-26",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "131743",
+        "competicion": "fifa.world.u17"
       }
     ]
   },
@@ -28666,7 +28676,7 @@
     ]
   },
   "v3|131735|all": {
-    "fecha_cache": "2026-11-26T11:30:06.761306",
+    "fecha_cache": "2026-12-01T11:30:09.131825",
     "historial": [
       {
         "id": "401873520",
@@ -28686,6 +28696,16 @@
         "es_local": false,
         "resultado": "E",
         "rival_id": "16295",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873569",
+        "fecha": "2026-11-26",
+        "goles_favor": 8,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "130885",
         "competicion": "fifa.world.u17"
       }
     ]
@@ -28831,7 +28851,7 @@
     ]
   },
   "v3|20064|all": {
-    "fecha_cache": "2026-11-26T11:30:08.275385",
+    "fecha_cache": "2026-12-01T11:30:05.804297",
     "historial": [
       {
         "id": "552050",
@@ -28971,6 +28991,16 @@
         "es_local": true,
         "resultado": "V",
         "rival_id": "131736",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873572",
+        "fecha": "2026-11-26",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "8425",
         "competicion": "fifa.world.u17"
       }
     ]
@@ -29795,7 +29825,7 @@
     ]
   },
   "v3|8420|all": {
-    "fecha_cache": "2026-11-27T11:30:57.677527",
+    "fecha_cache": "2026-12-01T11:30:08.370208",
     "historial": [
       {
         "id": "489288",
@@ -29995,6 +30025,16 @@
         "es_local": true,
         "resultado": "D",
         "rival_id": "131741",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873581",
+        "fecha": "2026-11-27",
+        "goles_favor": 7,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "8419",
         "competicion": "fifa.world.u17"
       }
     ]
@@ -30825,7 +30865,7 @@
     ]
   },
   "v3|22060|all": {
-    "fecha_cache": "2026-11-28T11:30:32.604771",
+    "fecha_cache": "2026-12-01T11:30:03.461433",
     "historial": [
       {
         "id": "688468",
@@ -31689,18 +31729,8 @@
     "historial": []
   },
   "v3|17639|all": {
-    "fecha_cache": "2026-11-28T11:30:34.818097",
+    "fecha_cache": "2026-12-01T11:30:09.475025",
     "historial": [
-      {
-        "id": "698293",
-        "fecha": "2024-02-27",
-        "goles_favor": 1,
-        "goles_contra": 5,
-        "es_local": false,
-        "resultado": "D",
-        "rival_id": "9531",
-        "competicion": "fifa.friendly.w"
-      },
       {
         "id": "701269",
         "fecha": "2024-04-05",
@@ -31939,6 +31969,16 @@
         "es_local": true,
         "resultado": "E",
         "rival_id": "20795",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "401934357",
+        "fecha": "2026-11-28",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "19965",
         "competicion": "fifa.friendly.w"
       }
     ]
@@ -32199,7 +32239,7 @@
     ]
   },
   "v3|17642|all": {
-    "fecha_cache": "2026-11-28T11:30:35.443376",
+    "fecha_cache": "2026-12-01T11:30:02.928816",
     "historial": [
       {
         "id": "466876",
@@ -32366,6 +32406,16 @@
         "fecha": "2025-04-08",
         "goles_favor": 1,
         "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2754",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "401934222",
+        "fecha": "2026-11-28",
+        "goles_favor": 0,
+        "goles_contra": 3,
         "es_local": false,
         "resultado": "D",
         "rival_id": "2754",
@@ -36809,6 +36859,4846 @@
         "resultado": "V",
         "rival_id": "18772",
         "competicion": "fifa.friendly.w"
+      }
+    ]
+  },
+  "v3|20884|all": {
+    "fecha_cache": "2026-12-01T11:30:04.406131",
+    "historial": [
+      {
+        "id": "633989",
+        "fecha": "2021-11-25",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20974",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634013",
+        "fecha": "2021-11-30",
+        "goles_favor": 4,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20974",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634032",
+        "fecha": "2022-02-23",
+        "goles_favor": 5,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20973",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634038",
+        "fecha": "2022-04-07",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21486",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634060",
+        "fecha": "2022-04-12",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2756",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634643",
+        "fecha": "2022-06-24",
+        "goles_favor": 0,
+        "goles_contra": 5,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2758",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "634100",
+        "fecha": "2022-09-02",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "9531",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634115",
+        "fecha": "2022-09-06",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21486",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "666617",
+        "fecha": "2023-02-21",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "20883",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668132",
+        "fecha": "2023-04-07",
+        "goles_favor": 6,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20920",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668397",
+        "fecha": "2023-04-10",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "13313",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "724242",
+        "fecha": "2025-02-21",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7536",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724261",
+        "fecha": "2025-02-25",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "20909",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724283",
+        "fecha": "2025-04-04",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20919",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724301",
+        "fecha": "2025-04-08",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20909",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724330",
+        "fecha": "2025-05-30",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20919",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724365",
+        "fecha": "2025-06-03",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7536",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "761138",
+        "fecha": "2026-03-03",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2896",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761178",
+        "fecha": "2026-03-07",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "2764",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761203",
+        "fecha": "2026-04-14",
+        "goles_favor": 0,
+        "goles_contra": 6,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2792",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761230",
+        "fecha": "2026-04-18",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2764",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761243",
+        "fecha": "2026-06-05",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2792",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761278",
+        "fecha": "2026-06-09",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2896",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878160",
+        "fecha": "2026-10-09",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7536",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878144",
+        "fecha": "2026-10-13",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7536",
+        "competicion": "fifa.wworldq.uefa"
+      }
+    ]
+  },
+  "v3|20919|all": {
+    "fecha_cache": "2026-12-01T11:30:04.768767",
+    "historial": [
+      {
+        "id": "633377",
+        "fecha": "2022-04-11",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2752",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "634084",
+        "fecha": "2022-06-28",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "20886",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634102",
+        "fecha": "2022-09-02",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17640",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "657423",
+        "fecha": "2022-11-15",
+        "goles_favor": 5,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20908",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668135",
+        "fecha": "2023-04-07",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21486",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668403",
+        "fecha": "2023-04-11",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21486",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "723703",
+        "fecha": "2024-11-29",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20864",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "723704",
+        "fecha": "2024-12-03",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "20864",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "724226",
+        "fecha": "2025-02-21",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20909",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724252",
+        "fecha": "2025-02-25",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7536",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724283",
+        "fecha": "2025-04-04",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "20884",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724307",
+        "fecha": "2025-04-08",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7536",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724330",
+        "fecha": "2025-05-30",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "20884",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724362",
+        "fecha": "2025-06-03",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "20909",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "760197",
+        "fecha": "2025-10-24",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20967",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "760198",
+        "fecha": "2025-10-28",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20883",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "762064",
+        "fecha": "2025-11-29",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "4178",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761132",
+        "fecha": "2026-03-03",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "21557",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761167",
+        "fecha": "2026-03-07",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20972",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761198",
+        "fecha": "2026-04-14",
+        "goles_favor": 5,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21484",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761217",
+        "fecha": "2026-04-18",
+        "goles_favor": 7,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21484",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761235",
+        "fecha": "2026-06-05",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20972",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761267",
+        "fecha": "2026-06-09",
+        "goles_favor": 6,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21557",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878163",
+        "fecha": "2026-10-09",
+        "goles_favor": 0,
+        "goles_contra": 8,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7151",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878147",
+        "fecha": "2026-10-13",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7151",
+        "competicion": "fifa.wworldq.uefa"
+      }
+    ]
+  },
+  "v3|17972|all": {
+    "fecha_cache": "2026-12-01T11:30:05.238406",
+    "historial": [
+      {
+        "id": "552052",
+        "fecha": "2019-10-26",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17973",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "552043",
+        "fecha": "2019-10-29",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "6690",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "552034",
+        "fecha": "2019-11-01",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "8421",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "559295",
+        "fecha": "2019-11-06",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "8415",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873511",
+        "fecha": "2026-11-19",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "8412",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873538",
+        "fecha": "2026-11-22",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "131744",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873560",
+        "fecha": "2026-11-25",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "131745",
+        "competicion": "fifa.world.u17"
+      }
+    ]
+  },
+  "v3|134172|all": {
+    "fecha_cache": "2026-12-01T11:30:06.698473",
+    "historial": [
+      {
+        "id": "401873526",
+        "fecha": "2026-11-21",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "131739",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873554",
+        "fecha": "2026-11-24",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "17976",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873578",
+        "fecha": "2026-11-27",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "131734",
+        "competicion": "fifa.world.u17"
+      }
+    ]
+  },
+  "v3|21911|all": {
+    "fecha_cache": "2026-12-01T11:30:07.168173",
+    "historial": [
+      {
+        "id": "747963",
+        "fecha": "2025-07-07",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "21129",
+        "competicion": "caf.w.nations"
+      },
+      {
+        "id": "747969",
+        "fecha": "2025-07-11",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "13313",
+        "competicion": "caf.w.nations"
+      },
+      {
+        "id": "747974",
+        "fecha": "2025-07-14",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2757",
+        "competicion": "caf.w.nations"
+      },
+      {
+        "id": "401879500",
+        "fecha": "2026-07-27",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "13313",
+        "competicion": "caf.w.nations"
+      },
+      {
+        "id": "401879493",
+        "fecha": "2026-07-31",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "131657",
+        "competicion": "caf.w.nations"
+      },
+      {
+        "id": "401879504",
+        "fecha": "2026-08-04",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "18406",
+        "competicion": "caf.w.nations"
+      }
+    ]
+  },
+  "v3|131561|all": {
+    "fecha_cache": "2026-12-01T11:30:07.693141",
+    "historial": [
+      {
+        "id": "401868987",
+        "fecha": "2026-04-15",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2751",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "401879501",
+        "fecha": "2026-07-26",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "18221",
+        "competicion": "caf.w.nations"
+      },
+      {
+        "id": "401879495",
+        "fecha": "2026-07-30",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "21823",
+        "competicion": "caf.w.nations"
+      },
+      {
+        "id": "401879485",
+        "fecha": "2026-08-03",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "21302",
+        "competicion": "caf.w.nations"
+      }
+    ]
+  },
+  "v3|8414|all": {
+    "fecha_cache": "2026-12-01T11:30:08.021063",
+    "historial": [
+      {
+        "id": "552060",
+        "fecha": "2019-10-27",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20063",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "552057",
+        "fecha": "2019-10-30",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "8415",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "552056",
+        "fecha": "2019-11-02",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17976",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "559300",
+        "fecha": "2019-11-05",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20067",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "559619",
+        "fecha": "2019-11-10",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "5379",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "688164",
+        "fecha": "2023-11-12",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "17975",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "688176",
+        "fecha": "2023-11-15",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "8415",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "688188",
+        "fecha": "2023-11-18",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "22033",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "735986",
+        "fecha": "2025-11-04",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "5379",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "736000",
+        "fecha": "2025-11-07",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "130888",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "736020",
+        "fecha": "2025-11-10",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "5351",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "761097",
+        "fecha": "2025-11-15",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "5054",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873517",
+        "fecha": "2026-11-19",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "130890",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873536",
+        "fecha": "2026-11-22",
+        "goles_favor": 6,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18765",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873561",
+        "fecha": "2026-11-25",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17973",
+        "competicion": "fifa.world.u17"
+      }
+    ]
+  },
+  "v3|131741|all": {
+    "fecha_cache": "2026-12-01T11:30:08.714148",
+    "historial": [
+      {
+        "id": "401873530",
+        "fecha": "2026-11-21",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "8419",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873550",
+        "fecha": "2026-11-24",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "8420",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873575",
+        "fecha": "2026-11-27",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "18768",
+        "competicion": "fifa.world.u17"
+      }
+    ]
+  },
+  "v3|18736|all": {
+    "fecha_cache": "2026-12-01T11:30:09.762509",
+    "historial": [
+      {
+        "id": "665660",
+        "fecha": "2023-04-11",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "20921",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668381",
+        "fecha": "2023-07-02",
+        "goles_favor": 0,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7151",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "724244",
+        "fecha": "2025-02-21",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17640",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724273",
+        "fecha": "2025-02-26",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "9531",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724277",
+        "fecha": "2025-04-04",
+        "goles_favor": 0,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "5159",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724302",
+        "fecha": "2025-04-08",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "5159",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724346",
+        "fecha": "2025-05-30",
+        "goles_favor": 1,
+        "goles_contra": 5,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "17640",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724355",
+        "fecha": "2025-06-03",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "9531",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "735307",
+        "fecha": "2025-06-20",
+        "goles_favor": 0,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "735897",
+        "fecha": "2025-06-26",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2976",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "725198",
+        "fecha": "2025-07-03",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2792",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725206",
+        "fecha": "2025-07-07",
+        "goles_favor": 2,
+        "goles_contra": 6,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17640",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725215",
+        "fecha": "2025-07-11",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "9531",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "736774",
+        "fecha": "2025-10-24",
+        "goles_favor": 2,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "4178",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "736781",
+        "fecha": "2025-10-28",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "4178",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "760846",
+        "fecha": "2025-11-28",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17641",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "760055",
+        "fecha": "2025-12-01",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7536",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761141",
+        "fecha": "2026-03-03",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21486",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761181",
+        "fecha": "2026-03-07",
+        "goles_favor": 5,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21486",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761202",
+        "fecha": "2026-04-14",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "12633",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761211",
+        "fecha": "2026-04-18",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "12633",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761236",
+        "fecha": "2026-06-05",
+        "goles_favor": 6,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20967",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761272",
+        "fecha": "2026-06-09",
+        "goles_favor": 7,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20967",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878166",
+        "fecha": "2026-10-09",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "19345",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878150",
+        "fecha": "2026-10-13",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "19345",
+        "competicion": "fifa.wworldq.uefa"
+      }
+    ]
+  },
+  "v3|130886|all": {
+    "fecha_cache": "2026-12-01T11:30:10.159044",
+    "historial": [
+      {
+        "id": "735987",
+        "fecha": "2025-11-04",
+        "goles_favor": 4,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20063",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "735998",
+        "fecha": "2025-11-07",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "16306",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "736014",
+        "fecha": "2025-11-10",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "5054",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "761091",
+        "fecha": "2025-11-14",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "130888",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873516",
+        "fecha": "2026-11-19",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "131737",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873534",
+        "fecha": "2026-11-22",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "130883",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873564",
+        "fecha": "2026-11-25",
+        "goles_favor": 4,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "11399",
+        "competicion": "fifa.world.u17"
+      }
+    ]
+  },
+  "v3|18768|all": {
+    "fecha_cache": "2026-12-01T11:30:10.470938",
+    "historial": [
+      {
+        "id": "489298",
+        "fecha": "2017-10-06",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "18769",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "489284",
+        "fecha": "2017-10-09",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "18770",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "489272",
+        "fecha": "2017-10-12",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17975",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "489315",
+        "fecha": "2017-10-16",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "6650",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "735984",
+        "fecha": "2025-11-04",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "6650",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "736002",
+        "fecha": "2025-11-07",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "130887",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "736018",
+        "fecha": "2025-11-10",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "5349",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "761092",
+        "fecha": "2025-11-14",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "8415",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873531",
+        "fecha": "2026-11-21",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "8420",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873557",
+        "fecha": "2026-11-24",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "8419",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873575",
+        "fecha": "2026-11-27",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "131741",
+        "competicion": "fifa.world.u17"
+      }
+    ]
+  },
+  "v3|16306|all": {
+    "fecha_cache": "2026-12-01T11:30:10.888434",
+    "historial": [
+      {
+        "id": "688162",
+        "fecha": "2023-11-12",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "8422",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "688174",
+        "fecha": "2023-11-15",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "5379",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "688186",
+        "fecha": "2023-11-18",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "6650",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "688195",
+        "fecha": "2023-11-21",
+        "goles_favor": 0,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "8412",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "735988",
+        "fecha": "2025-11-04",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "5054",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "735998",
+        "fecha": "2025-11-07",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "130886",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "736013",
+        "fecha": "2025-11-10",
+        "goles_favor": 4,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20063",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "761102",
+        "fecha": "2025-11-15",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "5349",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873532",
+        "fecha": "2026-11-21",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20066",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873551",
+        "fecha": "2026-11-24",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "131740",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873576",
+        "fecha": "2026-11-27",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "5379",
+        "competicion": "fifa.world.u17"
+      }
+    ]
+  },
+  "v3|131734|all": {
+    "fecha_cache": "2026-12-01T11:30:11.314856",
+    "historial": [
+      {
+        "id": "401873529",
+        "fecha": "2026-11-21",
+        "goles_favor": 2,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17976",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873553",
+        "fecha": "2026-11-24",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "131739",
+        "competicion": "fifa.world.u17"
+      },
+      {
+        "id": "401873578",
+        "fecha": "2026-11-27",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "134172",
+        "competicion": "fifa.world.u17"
+      }
+    ]
+  },
+  "v3|20865|all": {
+    "fecha_cache": "2026-12-01T11:30:11.600008",
+    "historial": [
+      {
+        "id": "621320",
+        "fecha": "2022-07-11",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "18444",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "621311",
+        "fecha": "2022-07-15",
+        "goles_favor": 0,
+        "goles_contra": 5,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "5159",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "634107",
+        "fecha": "2022-09-02",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20967",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634112",
+        "fecha": "2022-09-06",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "19156",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "655625",
+        "fecha": "2022-11-15",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2792",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "666583",
+        "fecha": "2023-04-06",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "12634",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668833",
+        "fecha": "2023-07-14",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "12633",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "669293",
+        "fecha": "2023-07-18",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "6517",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "724239",
+        "fecha": "2025-02-21",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "19345",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724257",
+        "fecha": "2025-02-25",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20920",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724290",
+        "fecha": "2025-04-04",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "18395",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724316",
+        "fecha": "2025-04-08",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18395",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724334",
+        "fecha": "2025-05-30",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "19345",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724369",
+        "fecha": "2025-06-03",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "20920",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "736775",
+        "fecha": "2025-10-24",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "3683",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "736779",
+        "fecha": "2025-10-29",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "3683",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "761154",
+        "fecha": "2026-03-03",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17641",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761174",
+        "fecha": "2026-03-07",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "20973",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761199",
+        "fecha": "2026-04-14",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20864",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761223",
+        "fecha": "2026-04-18",
+        "goles_favor": 4,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20864",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761255",
+        "fecha": "2026-06-05",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "20973",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761276",
+        "fecha": "2026-06-09",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "17641",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878162",
+        "fecha": "2026-10-09",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "9531",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878146",
+        "fecha": "2026-10-13",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "9531",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401933100",
+        "fecha": "2026-11-27",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2976",
+        "competicion": "fifa.friendly.w"
+      }
+    ]
+  },
+  "v3|2976|all": {
+    "fecha_cache": "2026-12-01T11:30:11.978439",
+    "historial": [
+      {
+        "id": "633980",
+        "fecha": "2021-10-26",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "20921",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634005",
+        "fecha": "2021-11-26",
+        "goles_favor": 0,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "12634",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634021",
+        "fecha": "2021-11-30",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "20921",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634047",
+        "fecha": "2022-04-08",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20698",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634070",
+        "fecha": "2022-04-12",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20698",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "645001",
+        "fecha": "2022-06-25",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "9531",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "634109",
+        "fecha": "2022-09-02",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "12634",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "634127",
+        "fecha": "2022-09-06",
+        "goles_favor": 1,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "657264",
+        "fecha": "2022-11-14",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21481",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668130",
+        "fecha": "2023-04-07",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "18889",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668395",
+        "fecha": "2023-04-10",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18889",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "724234",
+        "fecha": "2025-02-21",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "20921",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724264",
+        "fecha": "2025-02-25",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "20973",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724282",
+        "fecha": "2025-04-04",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "4178",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724318",
+        "fecha": "2025-04-08",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "4178",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724329",
+        "fecha": "2025-05-30",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "20921",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724363",
+        "fecha": "2025-06-03",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "20973",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "735897",
+        "fecha": "2025-06-26",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "18736",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761140",
+        "fecha": "2026-03-03",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20971",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761166",
+        "fecha": "2026-03-07",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21395",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761188",
+        "fecha": "2026-04-14",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21395",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761265",
+        "fecha": "2026-06-09",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20971",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878170",
+        "fecha": "2026-10-09",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "5159",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878154",
+        "fecha": "2026-10-13",
+        "goles_favor": 0,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "5159",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401933100",
+        "fecha": "2026-11-27",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20865",
+        "competicion": "fifa.friendly.w"
+      }
+    ]
+  },
+  "v3|19345|all": {
+    "fecha_cache": "2026-12-01T11:30:12.398787",
+    "historial": [
+      {
+        "id": "666852",
+        "fecha": "2023-04-11",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7151",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "698119",
+        "fecha": "2024-02-23",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "17641",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "698120",
+        "fecha": "2024-02-27",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17641",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "724239",
+        "fecha": "2025-02-21",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20865",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724259",
+        "fecha": "2025-02-25",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "18395",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724288",
+        "fecha": "2025-04-04",
+        "goles_favor": 5,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20920",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724303",
+        "fecha": "2025-04-08",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "20920",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724334",
+        "fecha": "2025-05-30",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20865",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724356",
+        "fecha": "2025-06-03",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18395",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "738463",
+        "fecha": "2025-06-27",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20886",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "725201",
+        "fecha": "2025-07-04",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2756",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725209",
+        "fecha": "2025-07-08",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2764",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725216",
+        "fecha": "2025-07-12",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2896",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "759235",
+        "fecha": "2025-10-24",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7151",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "758973",
+        "fecha": "2025-10-28",
+        "goles_favor": 5,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "12634",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "762063",
+        "fecha": "2025-11-28",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20921",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "762065",
+        "fecha": "2025-12-02",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "19156",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761148",
+        "fecha": "2026-03-03",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7151",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761164",
+        "fecha": "2026-03-07",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761201",
+        "fecha": "2026-04-14",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "4178",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761225",
+        "fecha": "2026-04-18",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "4178",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761248",
+        "fecha": "2026-06-05",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761274",
+        "fecha": "2026-06-09",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7151",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878166",
+        "fecha": "2026-10-09",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "18736",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878150",
+        "fecha": "2026-10-13",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18736",
+        "competicion": "fifa.wworldq.uefa"
+      }
+    ]
+  },
+  "v3|4178|all": {
+    "fecha_cache": "2026-12-01T11:30:12.756738",
+    "historial": [
+      {
+        "id": "665263",
+        "fecha": "2023-07-06",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "622585",
+        "fecha": "2023-07-20",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2751",
+        "competicion": "fifa.wwc"
+      },
+      {
+        "id": "622565",
+        "fecha": "2023-07-26",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2753",
+        "competicion": "fifa.wwc"
+      },
+      {
+        "id": "622549",
+        "fecha": "2023-07-31",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "2761",
+        "competicion": "fifa.wwc"
+      },
+      {
+        "id": "698285",
+        "fecha": "2024-02-23",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "2792",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "697145",
+        "fecha": "2024-02-27",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "12634",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "724241",
+        "fecha": "2025-02-21",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20973",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724263",
+        "fecha": "2025-02-25",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "20921",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724282",
+        "fecha": "2025-04-04",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "2976",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724318",
+        "fecha": "2025-04-08",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2976",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724328",
+        "fecha": "2025-05-30",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20973",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724354",
+        "fecha": "2025-06-03",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20921",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "734963",
+        "fecha": "2025-06-27",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2765",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "734964",
+        "fecha": "2025-06-29",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2765",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "736774",
+        "fecha": "2025-10-24",
+        "goles_favor": 4,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18736",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "736781",
+        "fecha": "2025-10-28",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "18736",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "762064",
+        "fecha": "2025-11-29",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20919",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761150",
+        "fecha": "2026-03-03",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761172",
+        "fecha": "2026-03-07",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7151",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761201",
+        "fecha": "2026-04-14",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "19345",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761225",
+        "fecha": "2026-04-18",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "19345",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761250",
+        "fecha": "2026-06-05",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7151",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761264",
+        "fecha": "2026-06-09",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878167",
+        "fecha": "2026-10-09",
+        "goles_favor": 8,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21485",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878151",
+        "fecha": "2026-10-13",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21485",
+        "competicion": "fifa.wworldq.uefa"
+      }
+    ]
+  },
+  "v3|17641|all": {
+    "fecha_cache": "2026-12-01T11:30:13.283126",
+    "historial": [
+      {
+        "id": "722319",
+        "fecha": "2024-11-29",
+        "goles_favor": 0,
+        "goles_contra": 6,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2756",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "717721",
+        "fecha": "2024-12-03",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "5159",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "724225",
+        "fecha": "2025-02-21",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "3683",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724258",
+        "fecha": "2025-02-25",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2762",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724294",
+        "fecha": "2025-04-04",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724309",
+        "fecha": "2025-04-08",
+        "goles_favor": 3,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "3683",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724341",
+        "fecha": "2025-05-30",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724351",
+        "fecha": "2025-06-03",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2762",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "735351",
+        "fecha": "2025-06-26",
+        "goles_favor": 4,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "6517",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "725197",
+        "fecha": "2025-07-02",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2762",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725205",
+        "fecha": "2025-07-06",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "3683",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725212",
+        "fecha": "2025-07-10",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7536",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725222",
+        "fecha": "2025-07-18",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17640",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "758413",
+        "fecha": "2025-10-24",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2753",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "759113",
+        "fecha": "2025-10-28",
+        "goles_favor": 4,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "12633",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "760846",
+        "fecha": "2025-11-28",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "18736",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761314",
+        "fecha": "2025-12-02",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "12634",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761154",
+        "fecha": "2026-03-03",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20865",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761171",
+        "fecha": "2026-03-07",
+        "goles_favor": 4,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20864",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761205",
+        "fecha": "2026-04-14",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20973",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761231",
+        "fecha": "2026-04-18",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "20973",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761254",
+        "fecha": "2026-06-05",
+        "goles_favor": 6,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20864",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761276",
+        "fecha": "2026-06-09",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20865",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878168",
+        "fecha": "2026-10-09",
+        "goles_favor": 7,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21486",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878152",
+        "fecha": "2026-10-13",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21486",
+        "competicion": "fifa.wworldq.uefa"
+      }
+    ]
+  },
+  "v3|18444|all": {
+    "fecha_cache": "2026-12-01T11:30:13.565510",
+    "historial": [
+      {
+        "id": "664275",
+        "fecha": "2023-02-21",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7151",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "670485",
+        "fecha": "2023-02-23",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17641",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "667104",
+        "fecha": "2023-04-07",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18736",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668406",
+        "fecha": "2023-04-11",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "6517",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "680389",
+        "fecha": "2023-07-18",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "3683",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "698251",
+        "fecha": "2024-02-23",
+        "goles_favor": 2,
+        "goles_contra": 7,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "5159",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "698286",
+        "fecha": "2024-02-28",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "2896",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "724246",
+        "fecha": "2025-02-21",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "12633",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724251",
+        "fecha": "2025-02-25",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2756",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724286",
+        "fecha": "2025-04-04",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7151",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724321",
+        "fecha": "2025-04-08",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7151",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724331",
+        "fecha": "2025-05-30",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "12633",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724370",
+        "fecha": "2025-06-03",
+        "goles_favor": 0,
+        "goles_contra": 6,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2756",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "736773",
+        "fecha": "2025-10-24",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "6517",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "736782",
+        "fecha": "2025-10-28",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "6517",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "760054",
+        "fecha": "2025-11-27",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7536",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "760056",
+        "fecha": "2025-12-01",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "20886",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761133",
+        "fecha": "2026-03-03",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2762",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761179",
+        "fecha": "2026-03-07",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "20921",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761190",
+        "fecha": "2026-04-14",
+        "goles_favor": 1,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2756",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761208",
+        "fecha": "2026-04-18",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "2756",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761234",
+        "fecha": "2026-06-05",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20921",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761277",
+        "fecha": "2026-06-09",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2762",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878165",
+        "fecha": "2026-10-09",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21479",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878149",
+        "fecha": "2026-10-13",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21479",
+        "competicion": "fifa.wworldq.uefa"
+      }
+    ]
+  },
+  "v3|8491|all": {
+    "fecha_cache": "2026-12-01T11:30:13.975592",
+    "historial": [
+      {
+        "id": "750879",
+        "fecha": "2025-10-18",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "17992",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "750885",
+        "fecha": "2025-10-25",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "8506",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "759210",
+        "fecha": "2025-10-30",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "19318",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "750897",
+        "fecha": "2025-11-08",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "20738",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "750901",
+        "fecha": "2025-11-15",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "18836",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "750914",
+        "fecha": "2025-11-22",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "19321",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "750922",
+        "fecha": "2025-11-29",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "10618",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "750931",
+        "fecha": "2025-12-06",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "9987",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "750937",
+        "fecha": "2025-12-13",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7051",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "760398",
+        "fecha": "2025-12-16",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "147",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "750958",
+        "fecha": "2026-01-17",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7044",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "750968",
+        "fecha": "2026-01-24",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "7059",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "750976",
+        "fecha": "2026-01-31",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "8489",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "750987",
+        "fecha": "2026-02-07",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "21961",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "750949",
+        "fecha": "2026-02-14",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "8497",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "750988",
+        "fecha": "2026-02-21",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "8490",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "751005",
+        "fecha": "2026-02-28",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7043",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "751014",
+        "fecha": "2026-03-07",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7057",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "751023",
+        "fecha": "2026-03-14",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "11170",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "751032",
+        "fecha": "2026-03-21",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17992",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "751041",
+        "fecha": "2026-03-28",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "8506",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "751042",
+        "fecha": "2026-04-11",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "20738",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "751058",
+        "fecha": "2026-04-18",
+        "goles_favor": 1,
+        "goles_contra": 5,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "18836",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "751065",
+        "fecha": "2026-04-25",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "19321",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "751075",
+        "fecha": "2026-05-09",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "10618",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "751079",
+        "fecha": "2026-05-16",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "9987",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "751087",
+        "fecha": "2026-05-23",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7051",
+        "competicion": "ned.3"
+      },
+      {
+        "id": "401907192",
+        "fecha": "2026-09-01",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "8487",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "401916908",
+        "fecha": "2026-09-22",
+        "goles_favor": 6,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "8511",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "401925231",
+        "fecha": "2026-10-29",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "8489",
+        "competicion": "ned.cup"
+      }
+    ]
+  },
+  "v3|132998|all": {
+    "fecha_cache": "2026-12-01T11:30:14.389923",
+    "historial": [
+      {
+        "id": "401909231",
+        "fecha": "2026-09-02",
+        "goles_favor": 4,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "133001",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "401916912",
+        "fecha": "2026-09-23",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "11813",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "401925227",
+        "fecha": "2026-10-29",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "8507",
+        "competicion": "ned.cup"
+      }
+    ]
+  },
+  "v3|8609|all": {
+    "fecha_cache": "2026-12-01T11:30:14.840680",
+    "historial": [
+      {
+        "id": "401873705",
+        "fecha": "2026-05-27",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "10618",
+        "competicion": "ned.3.promotion.relegation"
+      },
+      {
+        "id": "401873706",
+        "fecha": "2026-05-30",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "10618",
+        "competicion": "ned.3.promotion.relegation"
+      },
+      {
+        "id": "401907266",
+        "fecha": "2026-09-02",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "9994",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "401916461",
+        "fecha": "2026-09-22",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "18380",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "401925239",
+        "fecha": "2026-10-28",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7065",
+        "competicion": "ned.cup"
+      }
+    ]
+  },
+  "v3|7046|all": {
+    "fecha_cache": "2026-12-01T11:30:15.398824",
+    "historial": [
+      {
+        "id": "759202",
+        "fecha": "2025-10-29",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "131458",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "760395",
+        "fecha": "2025-12-18",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2727",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "401906440",
+        "fecha": "2026-08-08",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7051",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401907193",
+        "fecha": "2026-09-01",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "8493",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "401916911",
+        "fecha": "2026-09-22",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "11812",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "401925179",
+        "fecha": "2026-10-28",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "4426",
+        "competicion": "ned.cup"
+      }
+    ]
+  },
+  "v3|20853|all": {
+    "fecha_cache": "2026-12-01T11:30:15.859566",
+    "historial": [
+      {
+        "id": "760659",
+        "fecha": "2025-11-22",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "131549",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "760671",
+        "fecha": "2025-11-29",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "19437",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "760681",
+        "fecha": "2026-01-25",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18615",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "760690",
+        "fecha": "2026-02-01",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "18615",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "760693",
+        "fecha": "2026-02-08",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "131549",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "760703",
+        "fecha": "2026-02-15",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "19437",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401861662",
+        "fecha": "2026-03-14",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7339",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401861666",
+        "fecha": "2026-03-21",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7339",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401861670",
+        "fecha": "2026-04-10",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "8392",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401861672",
+        "fecha": "2026-04-17",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "8392",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401912247",
+        "fecha": "2026-11-23",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "133116",
+        "competicion": "caf.confed"
+      }
+    ]
+  },
+  "v3|133116|all": {
+    "fecha_cache": "2026-12-01T11:30:16.179254",
+    "historial": [
+      {
+        "id": "401909272",
+        "fecha": "2026-09-05",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "132885",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401909441",
+        "fecha": "2026-09-19",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "132885",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401912247",
+        "fecha": "2026-11-23",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "20853",
+        "competicion": "caf.confed"
+      }
+    ]
+  },
+  "v3|12634|all": {
+    "fecha_cache": "2026-12-01T11:30:16.529005",
+    "historial": [
+      {
+        "id": "666583",
+        "fecha": "2023-04-06",
+        "goles_favor": 4,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20865",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "666783",
+        "fecha": "2023-04-11",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "9531",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668421",
+        "fecha": "2023-07-09",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2765",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "697145",
+        "fecha": "2024-02-27",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "4178",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "724235",
+        "fecha": "2025-02-21",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2792",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724266",
+        "fecha": "2025-02-25",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "2764",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724296",
+        "fecha": "2025-04-04",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2896",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724320",
+        "fecha": "2025-04-08",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "2764",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724344",
+        "fecha": "2025-05-30",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2896",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724373",
+        "fecha": "2025-06-03",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2792",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "725202",
+        "fecha": "2025-07-05",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7151",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725211",
+        "fecha": "2025-07-09",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725218",
+        "fecha": "2025-07-13",
+        "goles_favor": 1,
+        "goles_contra": 6,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "5159",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "755884",
+        "fecha": "2025-10-25",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2751",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "758973",
+        "fecha": "2025-10-28",
+        "goles_favor": 2,
+        "goles_contra": 5,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "19345",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761956",
+        "fecha": "2025-11-28",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "17639",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761314",
+        "fecha": "2025-12-02",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "17641",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761137",
+        "fecha": "2026-03-03",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "6517",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761180",
+        "fecha": "2026-03-07",
+        "goles_favor": 6,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21480",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761206",
+        "fecha": "2026-04-14",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21030",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761207",
+        "fecha": "2026-04-18",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21030",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761247",
+        "fecha": "2026-06-05",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "21480",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761280",
+        "fecha": "2026-06-09",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "6517",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878159",
+        "fecha": "2026-10-09",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21030",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878143",
+        "fecha": "2026-10-13",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21030",
+        "competicion": "fifa.wworldq.uefa"
+      }
+    ]
+  },
+  "v3|2762|all": {
+    "fecha_cache": "2026-12-01T11:30:16.856784",
+    "historial": [
+      {
+        "id": "622568",
+        "fecha": "2023-07-25",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "17641",
+        "competicion": "fifa.wwc"
+      },
+      {
+        "id": "622552",
+        "fecha": "2023-07-30",
+        "goles_favor": 6,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21546",
+        "competicion": "fifa.wwc"
+      },
+      {
+        "id": "622600",
+        "fecha": "2023-08-05",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2758",
+        "competicion": "fifa.wwc"
+      },
+      {
+        "id": "724232",
+        "fecha": "2025-02-21",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724258",
+        "fecha": "2025-02-25",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "17641",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724284",
+        "fecha": "2025-04-04",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "3683",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724317",
+        "fecha": "2025-04-08",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724333",
+        "fecha": "2025-05-30",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "3683",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724351",
+        "fecha": "2025-06-03",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17641",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "732296",
+        "fecha": "2025-06-26",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2764",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "725197",
+        "fecha": "2025-07-02",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17641",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725204",
+        "fecha": "2025-07-06",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7536",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725213",
+        "fecha": "2025-07-10",
+        "goles_favor": 4,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "3683",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725220",
+        "fecha": "2025-07-16",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2792",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "757627",
+        "fecha": "2025-10-28",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2758",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "760932",
+        "fecha": "2025-11-28",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2752",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "759214",
+        "fecha": "2025-12-01",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "2896",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761133",
+        "fecha": "2026-03-03",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "18444",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761175",
+        "fecha": "2026-03-07",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2756",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761200",
+        "fecha": "2026-04-14",
+        "goles_favor": 5,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20921",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761228",
+        "fecha": "2026-04-18",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20921",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761242",
+        "fecha": "2026-06-05",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2756",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761277",
+        "fecha": "2026-06-09",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18444",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878171",
+        "fecha": "2026-10-09",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "18395",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878155",
+        "fecha": "2026-10-13",
+        "goles_favor": 6,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18395",
+        "competicion": "fifa.wworldq.uefa"
+      }
+    ]
+  },
+  "v3|12633|all": {
+    "fecha_cache": "2026-12-01T11:30:17.199345",
+    "historial": [
+      {
+        "id": "659449",
+        "fecha": "2023-02-21",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "12634",
+        "competicion": "global.pinatar_cup"
+      },
+      {
+        "id": "667183",
+        "fecha": "2023-04-07",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "2751",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "667193",
+        "fecha": "2023-04-11",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2894",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668833",
+        "fecha": "2023-07-14",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20865",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "668834",
+        "fecha": "2023-07-18",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "7536",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "697856",
+        "fecha": "2024-02-24",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21546",
+        "competicion": "global.pinatar_cup"
+      },
+      {
+        "id": "699182",
+        "fecha": "2024-02-27",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7536",
+        "competicion": "global.pinatar_cup"
+      },
+      {
+        "id": "724246",
+        "fecha": "2025-02-21",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "18444",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724260",
+        "fecha": "2025-02-25",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7151",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724291",
+        "fecha": "2025-04-04",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2756",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724308",
+        "fecha": "2025-04-08",
+        "goles_favor": 1,
+        "goles_contra": 6,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2756",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724331",
+        "fecha": "2025-05-30",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "18444",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724357",
+        "fecha": "2025-06-03",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7151",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "759112",
+        "fecha": "2025-10-24",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "18221",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "759113",
+        "fecha": "2025-10-28",
+        "goles_favor": 3,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "17641",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "760934",
+        "fecha": "2025-11-28",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "20886",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "760935",
+        "fecha": "2025-12-02",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2754",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "761146",
+        "fecha": "2026-03-03",
+        "goles_favor": 5,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20967",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761177",
+        "fecha": "2026-03-07",
+        "goles_favor": 7,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20967",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761202",
+        "fecha": "2026-04-14",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "18736",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761211",
+        "fecha": "2026-04-18",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "18736",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761251",
+        "fecha": "2026-06-05",
+        "goles_favor": 6,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21486",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761269",
+        "fecha": "2026-06-09",
+        "goles_favor": 5,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21486",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878164",
+        "fecha": "2026-10-09",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "6517",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878148",
+        "fecha": "2026-10-13",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "6517",
+        "competicion": "fifa.wworldq.uefa"
+      }
+    ]
+  },
+  "v3|2764|all": {
+    "fecha_cache": "2026-12-01T11:30:17.581570",
+    "historial": [
+      {
+        "id": "622589",
+        "fecha": "2023-08-15",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17640",
+        "competicion": "fifa.wwc"
+      },
+      {
+        "id": "622587",
+        "fecha": "2023-08-19",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2751",
+        "competicion": "fifa.wwc"
+      },
+      {
+        "id": "724231",
+        "fecha": "2025-02-21",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "2896",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724266",
+        "fecha": "2025-02-25",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "12634",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724293",
+        "fecha": "2025-04-04",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2792",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724320",
+        "fecha": "2025-04-08",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "12634",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724339",
+        "fecha": "2025-05-30",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "2792",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "724352",
+        "fecha": "2025-06-03",
+        "goles_favor": 6,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2896",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "732296",
+        "fecha": "2025-06-26",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "2762",
+        "competicion": "fifa.friendly.w"
+      },
+      {
+        "id": "725200",
+        "fecha": "2025-07-04",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "2896",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725209",
+        "fecha": "2025-07-08",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "19345",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725217",
+        "fecha": "2025-07-12",
+        "goles_favor": 4,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2756",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "725221",
+        "fecha": "2025-07-17",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "5159",
+        "competicion": "uefa.weuro"
+      },
+      {
+        "id": "736768",
+        "fecha": "2025-10-24",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17640",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "736770",
+        "fecha": "2025-10-28",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "17640",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "760312",
+        "fecha": "2025-11-28",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2755",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "760314",
+        "fecha": "2025-12-02",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "2755",
+        "competicion": "uefa.w.nations"
+      },
+      {
+        "id": "761142",
+        "fecha": "2026-03-03",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "2792",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761178",
+        "fecha": "2026-03-07",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "20884",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761204",
+        "fecha": "2026-04-14",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2896",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761230",
+        "fecha": "2026-04-18",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20884",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761240",
+        "fecha": "2026-06-05",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2896",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "761258",
+        "fecha": "2026-06-09",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "2792",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878172",
+        "fecha": "2026-10-09",
+        "goles_favor": 5,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21483",
+        "competicion": "fifa.wworldq.uefa"
+      },
+      {
+        "id": "401878156",
+        "fecha": "2026-10-13",
+        "goles_favor": 10,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21483",
+        "competicion": "fifa.wworldq.uefa"
+      }
+    ]
+  },
+  "v3|21290|all": {
+    "fecha_cache": "2026-12-01T11:30:21.507787",
+    "historial": [
+      {
+        "id": "759767",
+        "fecha": "2025-10-29",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "131470",
+        "competicion": "esp.copa_del_rey"
+      },
+      {
+        "id": "401906316",
+        "fecha": "2026-08-08",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "5424",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401907091",
+        "fecha": "2026-08-12",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "132989",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401911784",
+        "fecha": "2026-08-19",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "5462",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401913087",
+        "fecha": "2026-08-22",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "133295",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401928520",
+        "fecha": "2026-10-27",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "133839",
+        "competicion": "esp.copa_del_rey"
+      }
+    ]
+  },
+  "v3|17570|all": {
+    "fecha_cache": "2026-12-01T11:30:21.859610",
+    "historial": [
+      {
+        "id": "401906694",
+        "fecha": "2026-08-08",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "132940",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401906720",
+        "fecha": "2026-08-11",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "6856",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401909603",
+        "fecha": "2026-08-14",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "133134",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401911644",
+        "fecha": "2026-08-19",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "133049",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401912678",
+        "fecha": "2026-08-22",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "133318",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401928517",
+        "fecha": "2026-10-29",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "131474",
+        "competicion": "esp.copa_del_rey"
+      }
+    ]
+  },
+  "v3|100|all": {
+    "fecha_cache": "2026-12-01T11:30:22.289539",
+    "historial": [
+      {
+        "id": "759782",
+        "fecha": "2025-10-29",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18388",
+        "competicion": "esp.copa_del_rey"
+      },
+      {
+        "id": "761024",
+        "fecha": "2025-12-02",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "84",
+        "competicion": "esp.copa_del_rey"
+      },
+      {
+        "id": "401928490",
+        "fecha": "2026-10-29",
+        "goles_favor": 3,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "92",
+        "competicion": "esp.copa_del_rey"
       }
     ]
   }
