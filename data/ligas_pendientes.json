@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "ligas": [
     {
       "pais": "",
@@ -32,10 +32,10 @@
       "pais": "",
       "liga": "Women's International Friendly",
       "liga_id": "3923",
-      "veces_visto": 1001,
+      "veces_visto": 1002,
       "ejemplo_partido": "China vs Vietnam",
       "fixture_id": "401916262",
-      "ultimo_visto": "2026-12-02"
+      "ultimo_visto": "2026-12-03"
     },
     {
       "pais": "",
@@ -1704,6 +1704,15 @@
     },
     {
       "pais": "",
+      "liga": "FIFA U-17 World Cup, Round of 16",
+      "liga_id": "5697",
+      "veces_visto": 4,
+      "ejemplo_partido": "Italy U17 vs Belgium U17",
+      "fixture_id": "401937029",
+      "ultimo_visto": "2026-12-03"
+    },
+    {
+      "pais": "",
       "liga": "Serie A",
       "liga_id": "730",
       "veces_visto": 3,
@@ -1791,15 +1800,6 @@
       "ejemplo_partido": "O'Higgins vs Deportes Concepcion",
       "fixture_id": "401926700",
       "ultimo_visto": "2026-10-06"
-    },
-    {
-      "pais": "",
-      "liga": "Copa Bolivia, Quarterfinals - 1st Leg",
-      "liga_id": "23284",
-      "veces_visto": 2,
-      "ejemplo_partido": "Independiente Petrolero vs Aurora",
-      "fixture_id": "401929988",
-      "ultimo_visto": "2026-10-21"
     }
   ]
 }
