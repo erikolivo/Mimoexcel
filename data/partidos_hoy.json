@@ -14650,10 +14650,114 @@
           },
           "periodo": 2,
           "estado_detalle": "Second Half"
+        },
+        {
+          "minuto": "52'",
+          "goles_local": 0,
+          "goles_visitante": 0,
+          "stats_local": {
+            "foulsCommitted": "6",
+            "yellowCards": "1",
+            "redCards": "0",
+            "offsides": "0",
+            "wonCorners": "0",
+            "saves": "1",
+            "possessionPct": "46.5",
+            "totalShots": "7",
+            "shotsOnTarget": "3",
+            "shotPct": "0.4",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "0",
+            "accuratePasses": "156",
+            "totalPasses": "211",
+            "passPct": "0.7",
+            "accurateCrosses": "0",
+            "totalCrosses": "5",
+            "crossPct": "0.0",
+            "totalLongBalls": "40",
+            "accurateLongBalls": "14",
+            "longballPct": "0.4",
+            "blockedShots": "2",
+            "effectiveTackles": "3",
+            "totalTackles": "7",
+            "tacklePct": "0.4",
+            "interceptions": "12",
+            "effectiveClearance": "26",
+            "totalClearance": "26"
+          },
+          "stats_visitante": {
+            "foulsCommitted": "8",
+            "yellowCards": "1",
+            "redCards": "0",
+            "offsides": "0",
+            "wonCorners": "3",
+            "saves": "3",
+            "possessionPct": "53.5",
+            "totalShots": "9",
+            "shotsOnTarget": "2",
+            "shotPct": "0.2",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "0",
+            "accuratePasses": "181",
+            "totalPasses": "240",
+            "passPct": "0.8",
+            "accurateCrosses": "3",
+            "totalCrosses": "8",
+            "crossPct": "0.4",
+            "totalLongBalls": "34",
+            "accurateLongBalls": "13",
+            "longballPct": "0.4",
+            "blockedShots": "5",
+            "effectiveTackles": "8",
+            "totalTackles": "10",
+            "tacklePct": "0.8",
+            "interceptions": "5",
+            "effectiveClearance": "10",
+            "totalClearance": "10"
+          },
+          "periodo": 2,
+          "estado_detalle": "Second Half"
         }
       ],
-      "alertas_enviadas": [],
-      "diferencia_maxima_alcanzada": 0
+      "alertas_enviadas": [
+        {
+          "tipo": "posible_victoria_favorito",
+          "minuto": "52'",
+          "texto": "🟢 Gana Fav",
+          "diferencia_goles": 0,
+          "id": "401931999-0",
+          "minuto_int": 52,
+          "marcador_alerta": [
+            0,
+            0
+          ],
+          "lado": "fav",
+          "criterio": "siguiente_gol",
+          "estado": "pendiente",
+          "resuelta_minuto": null,
+          "resuelta_motivo": null,
+          "resolucion_notificada": false,
+          "acierto": null,
+          "presion_lado": 16.754322705504535,
+          "nivel_local": 5.9544934185831515,
+          "nivel_visitante": 4.00120566914948,
+          "color_local": "🟡",
+          "color_visitante": "🟡"
+        }
+      ],
+      "diferencia_maxima_alcanzada": 0,
+      "nivel_actual": {
+        "local": {
+          "poder": 5.9544934185831515,
+          "color": "🟡",
+          "n": 6
+        },
+        "visitante": {
+          "poder": 4.00120566914948,
+          "color": "🟡",
+          "n": 6
+        }
+      }
     }
   ],
   "predicciones_activas": {},
