@@ -35249,7 +35249,7 @@
     ]
   },
   "v3|7517|all": {
-    "fecha_cache": "2026-11-29T11:31:16.789850",
+    "fecha_cache": "2026-12-06T11:31:29.224305",
     "historial": [
       {
         "id": "760666",
@@ -35379,6 +35379,16 @@
         "es_local": true,
         "resultado": "V",
         "rival_id": "132884",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401932107",
+        "fecha": "2026-11-29",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21800",
         "competicion": "caf.confed"
       }
     ]
@@ -45839,5 +45849,668 @@
         "competicion": "fifa.friendly.w"
       }
     ]
+  },
+  "v3|22425|all": {
+    "fecha_cache": "2026-12-06T11:31:28.829368",
+    "historial": [
+      {
+        "id": "401909432",
+        "fecha": "2026-09-05",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "133108",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401909449",
+        "fecha": "2026-09-12",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "133108",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401912475",
+        "fecha": "2026-10-17",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "7979",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401912483",
+        "fecha": "2026-10-24",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7979",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401932106",
+        "fecha": "2026-11-29",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "8380",
+        "competicion": "caf.confed"
+      }
+    ]
+  },
+  "v3|8170|all": {
+    "fecha_cache": "2026-12-06T11:31:45.039859",
+    "historial": []
+  },
+  "v3|2554|all": {
+    "fecha_cache": "2026-12-06T11:31:45.280473",
+    "historial": [
+      {
+        "id": "401935608",
+        "fecha": "2026-11-29",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "602",
+        "competicion": "nor.1.promotion.relegation"
+      }
+    ]
+  },
+  "v3|132911|all": {
+    "fecha_cache": "2026-12-06T11:31:45.654919",
+    "historial": [
+      {
+        "id": "401906210",
+        "fecha": "2026-09-06",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "22077",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401906226",
+        "fecha": "2026-09-13",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "22077",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401914235",
+        "fecha": "2026-10-18",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20854",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401914236",
+        "fecha": "2026-10-25",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20854",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401932180",
+        "fecha": "2026-11-28",
+        "goles_favor": 1,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "19221",
+        "competicion": "caf.champions"
+      }
+    ]
+  },
+  "v3|19414|all": {
+    "fecha_cache": "2026-12-06T11:31:45.858278",
+    "historial": [
+      {
+        "id": "760710",
+        "fecha": "2025-11-23",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "19436",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760753",
+        "fecha": "2025-11-30",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "22077",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760746",
+        "fecha": "2026-01-24",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "8377",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760722",
+        "fecha": "2026-02-01",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "8377",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760727",
+        "fecha": "2026-02-07",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "19436",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760735",
+        "fecha": "2026-02-14",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "22077",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401911609",
+        "fecha": "2026-09-06",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "133214",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401911620",
+        "fecha": "2026-09-13",
+        "goles_favor": 6,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "133214",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401914221",
+        "fecha": "2026-10-21",
+        "goles_favor": 6,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "132932",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401914262",
+        "fecha": "2026-10-25",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "132932",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401932161",
+        "fecha": "2026-11-29",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7085",
+        "competicion": "caf.champions"
+      }
+    ]
+  },
+  "v3|132914|all": {
+    "fecha_cache": "2026-12-06T11:31:46.052810",
+    "historial": [
+      {
+        "id": "401911594",
+        "fecha": "2026-09-06",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "133213",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401911593",
+        "fecha": "2026-09-10",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "133213",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401914218",
+        "fecha": "2026-10-18",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7084",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401914243",
+        "fecha": "2026-10-23",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7084",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401932162",
+        "fecha": "2026-11-28",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "8377",
+        "competicion": "caf.champions"
+      }
+    ]
+  },
+  "v3|19436|all": {
+    "fecha_cache": "2026-12-06T11:31:46.317404",
+    "historial": [
+      {
+        "id": "760710",
+        "fecha": "2025-11-23",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "19414",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760750",
+        "fecha": "2025-11-29",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "8377",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760715",
+        "fecha": "2026-01-25",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "22077",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760719",
+        "fecha": "2026-01-31",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "22077",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760727",
+        "fecha": "2026-02-07",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "19414",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760734",
+        "fecha": "2026-02-14",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "8377",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401905353",
+        "fecha": "2026-08-06",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "131470",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401906218",
+        "fecha": "2026-09-06",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "19222",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401906234",
+        "fecha": "2026-09-12",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "19222",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401914220",
+        "fecha": "2026-10-18",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "22563",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401914219",
+        "fecha": "2026-10-23",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "22563",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401932183",
+        "fecha": "2026-11-29",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "20219",
+        "competicion": "caf.champions"
+      }
+    ]
+  },
+  "v3|20219|all": {
+    "fecha_cache": "2026-12-06T11:31:59.945930",
+    "historial": [
+      {
+        "id": "401906224",
+        "fecha": "2026-09-05",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "18628",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401906240",
+        "fecha": "2026-09-13",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "18628",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401914247",
+        "fecha": "2026-10-17",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "20216",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401914249",
+        "fecha": "2026-10-25",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20216",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401932183",
+        "fecha": "2026-11-29",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "19436",
+        "competicion": "caf.champions"
+      }
+    ]
+  },
+  "v3|8377|all": {
+    "fecha_cache": "2026-12-06T11:32:00.186214",
+    "historial": [
+      {
+        "id": "724430",
+        "fecha": "2025-06-17",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "819",
+        "competicion": "fifa.cwc"
+      },
+      {
+        "id": "724445",
+        "fecha": "2025-06-20",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "18966",
+        "competicion": "fifa.cwc"
+      },
+      {
+        "id": "724462",
+        "fecha": "2025-06-25",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "363",
+        "competicion": "fifa.cwc"
+      },
+      {
+        "id": "760747",
+        "fecha": "2025-11-22",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "22077",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760750",
+        "fecha": "2025-11-29",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "19436",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760746",
+        "fecha": "2026-01-24",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "19414",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760722",
+        "fecha": "2026-02-01",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "19414",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760728",
+        "fecha": "2026-02-08",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "22077",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "760734",
+        "fecha": "2026-02-14",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "19436",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401861761",
+        "fecha": "2026-03-15",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "10207",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401861765",
+        "fecha": "2026-03-21",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "10207",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401861768",
+        "fecha": "2026-04-12",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7084",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401861771",
+        "fecha": "2026-04-18",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7084",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401913121",
+        "fecha": "2026-10-18",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "133222",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401913120",
+        "fecha": "2026-10-24",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "133222",
+        "competicion": "caf.champions"
+      },
+      {
+        "id": "401932162",
+        "fecha": "2026-11-28",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "132914",
+        "competicion": "caf.champions"
+      }
+    ]
+  },
+  "v3|7105|all": {
+    "fecha_cache": "2026-12-06T11:32:03.934342",
+    "historial": [
+      {
+        "id": "401922649",
+        "fecha": "2026-09-27",
+        "goles_favor": 0,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "133689",
+        "competicion": "club.friendly"
+      }
+    ]
+  },
+  "v3|21761|all": {
+    "fecha_cache": "2026-12-06T11:32:04.182646",
+    "historial": []
   }
 }
