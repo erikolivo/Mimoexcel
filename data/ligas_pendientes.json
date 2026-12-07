@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "ligas": [
     {
       "pais": "",
@@ -1722,6 +1722,15 @@
     },
     {
       "pais": "",
+      "liga": "FIFA U-17 World Cup, Quarterfinals",
+      "liga_id": "5697",
+      "veces_visto": 4,
+      "ejemplo_partido": "Japan U17 vs France U17",
+      "fixture_id": "401937036",
+      "ultimo_visto": "2026-12-07"
+    },
+    {
+      "pais": "",
       "liga": "Serie A",
       "liga_id": "730",
       "veces_visto": 3,
@@ -1791,15 +1800,6 @@
       "ejemplo_partido": "Unión Magdalena vs Independiente Santa Fe",
       "fixture_id": "401871780",
       "ultimo_visto": "2026-09-25"
-    },
-    {
-      "pais": "",
-      "liga": "Women's Europa Cup, Second Qualifying Round - 1st Leg",
-      "liga_id": "24079",
-      "veces_visto": 2,
-      "ejemplo_partido": "PAOK vs Spartak Myjava",
-      "fixture_id": "401916430",
-      "ultimo_visto": "2026-09-26"
     }
   ]
 }
