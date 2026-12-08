@@ -16758,6 +16758,73 @@
           },
           "periodo": 2,
           "estado_detalle": "Second Half"
+        },
+        {
+          "minuto": "90'+2'",
+          "goles_local": 0,
+          "goles_visitante": 0,
+          "stats_local": {
+            "foulsCommitted": "21",
+            "yellowCards": "4",
+            "redCards": "0",
+            "offsides": "5",
+            "wonCorners": "6",
+            "saves": "3",
+            "possessionPct": "57",
+            "totalShots": "13",
+            "shotsOnTarget": "3",
+            "shotPct": "0.2",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "0",
+            "accuratePasses": "431",
+            "totalPasses": "508",
+            "passPct": "0.8",
+            "accurateCrosses": "3",
+            "totalCrosses": "15",
+            "crossPct": "0.2",
+            "totalLongBalls": "37",
+            "accurateLongBalls": "12",
+            "longballPct": "0.3",
+            "blockedShots": "5",
+            "effectiveTackles": "14",
+            "totalTackles": "20",
+            "tacklePct": "0.7",
+            "interceptions": "9",
+            "effectiveClearance": "18",
+            "totalClearance": "18"
+          },
+          "stats_visitante": {
+            "foulsCommitted": "14",
+            "yellowCards": "4",
+            "redCards": "0",
+            "offsides": "2",
+            "wonCorners": "4",
+            "saves": "3",
+            "possessionPct": "43",
+            "totalShots": "12",
+            "shotsOnTarget": "3",
+            "shotPct": "0.3",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "0",
+            "accuratePasses": "288",
+            "totalPasses": "385",
+            "passPct": "0.7",
+            "accurateCrosses": "2",
+            "totalCrosses": "13",
+            "crossPct": "0.2",
+            "totalLongBalls": "71",
+            "accurateLongBalls": "21",
+            "longballPct": "0.3",
+            "blockedShots": "6",
+            "effectiveTackles": "9",
+            "totalTackles": "18",
+            "tacklePct": "0.5",
+            "interceptions": "6",
+            "effectiveClearance": "15",
+            "totalClearance": "15"
+          },
+          "periodo": 2,
+          "estado_detalle": "Second Half"
         }
       ],
       "alertas_enviadas": [],
@@ -18271,7 +18338,8 @@
         }
       ],
       "alertas_enviadas": [],
-      "diferencia_maxima_alcanzada": 0
+      "diferencia_maxima_alcanzada": 0,
+      "aviso_final_enviado": true
     },
     {
       "partido": "Manchester United vs RB Leipzig",
@@ -19751,7 +19819,8 @@
           "color": "🟢",
           "n": 6
         }
-      }
+      },
+      "aviso_final_enviado": true
     }
   ],
   "predicciones_activas": {},
