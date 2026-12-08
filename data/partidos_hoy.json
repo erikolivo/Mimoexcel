@@ -489,10 +489,104 @@
           },
           "periodo": 1,
           "estado_detalle": "First Half"
+        },
+        {
+          "minuto": "44'",
+          "goles_local": 1,
+          "goles_visitante": 1,
+          "stats_local": {
+            "foulsCommitted": "4",
+            "yellowCards": "2",
+            "redCards": "0",
+            "offsides": "3",
+            "wonCorners": "5",
+            "saves": "0",
+            "possessionPct": "72",
+            "totalShots": "11",
+            "shotsOnTarget": "3",
+            "shotPct": "0.3",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "0",
+            "accuratePasses": "265",
+            "totalPasses": "297",
+            "passPct": "0.9",
+            "crossPct": "0.0",
+            "longballPct": "0.0",
+            "blockedShots": "3",
+            "effectiveTackles": "1",
+            "totalTackles": "6",
+            "tacklePct": "0.2",
+            "effectiveClearance": "0",
+            "totalClearance": "2"
+          },
+          "stats_visitante": {
+            "foulsCommitted": "5",
+            "yellowCards": "1",
+            "redCards": "0",
+            "offsides": "0",
+            "wonCorners": "1",
+            "saves": "2",
+            "possessionPct": "28",
+            "totalShots": "2",
+            "shotsOnTarget": "1",
+            "shotPct": "0.5",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "0",
+            "accuratePasses": "83",
+            "totalPasses": "115",
+            "passPct": "0.7",
+            "crossPct": "0.0",
+            "longballPct": "0.0",
+            "blockedShots": "0",
+            "effectiveTackles": "6",
+            "totalTackles": "9",
+            "tacklePct": "0.7",
+            "effectiveClearance": "0",
+            "totalClearance": "17"
+          },
+          "periodo": 1,
+          "estado_detalle": "First Half"
         }
       ],
-      "alertas_enviadas": [],
-      "diferencia_maxima_alcanzada": 0
+      "alertas_enviadas": [
+        {
+          "tipo": "posible_victoria_favorito",
+          "minuto": "44'",
+          "texto": "🟢 Gana Fav [BAJA]",
+          "diferencia_goles": 0,
+          "id": "401899507-0",
+          "minuto_int": 44,
+          "marcador_alerta": [
+            1,
+            1
+          ],
+          "lado": "fav",
+          "criterio": "siguiente_gol",
+          "estado": "pendiente",
+          "resuelta_minuto": null,
+          "resuelta_motivo": null,
+          "resolucion_notificada": false,
+          "acierto": null,
+          "presion_lado": 15.934899959153736,
+          "nivel_local": 5.053341501305928,
+          "nivel_visitante": 4.346660057900382,
+          "color_local": "🟡",
+          "color_visitante": "🟡"
+        }
+      ],
+      "diferencia_maxima_alcanzada": 0,
+      "nivel_actual": {
+        "local": {
+          "poder": 5.053341501305928,
+          "color": "🟡",
+          "n": 6
+        },
+        "visitante": {
+          "poder": 4.346660057900382,
+          "color": "🟡",
+          "n": 6
+        }
+      }
     },
     {
       "partido": "Carrarese vs Pisa",
