@@ -3261,11 +3261,11 @@
           ],
           "lado": "fav",
           "criterio": "siguiente_gol",
-          "estado": "pendiente",
+          "estado": "fallo",
           "resuelta_minuto": null,
-          "resuelta_motivo": null,
-          "resolucion_notificada": false,
-          "acierto": null,
+          "resuelta_motivo": "sin_mas_goles",
+          "resolucion_notificada": true,
+          "acierto": false,
           "presion_lado": 13.610478669731007,
           "nivel_local": 4.148958861256031,
           "nivel_visitante": 3.4149904581649864,
@@ -3285,11 +3285,11 @@
           ],
           "lado": "fav",
           "criterio": "siguiente_gol",
-          "estado": "pendiente",
+          "estado": "fallo",
           "resuelta_minuto": null,
-          "resuelta_motivo": null,
-          "resolucion_notificada": false,
-          "acierto": null,
+          "resuelta_motivo": "sin_mas_goles",
+          "resolucion_notificada": true,
+          "acierto": false,
           "presion_lado": 16.492104102717686,
           "nivel_local": 4.148958861256031,
           "nivel_visitante": 3.4149904581649864,
@@ -3309,7 +3309,8 @@
           "color": "🔴",
           "n": 4
         }
-      }
+      },
+      "aviso_final_enviado": true
     },
     {
       "partido": "Al Wahda FC vs FC Nasaf",
