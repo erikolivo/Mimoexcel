@@ -16698,11 +16698,11 @@
           ],
           "lado": "rival",
           "criterio": "siguiente_gol",
-          "estado": "pendiente",
+          "estado": "fallo",
           "resuelta_minuto": null,
-          "resuelta_motivo": null,
-          "resolucion_notificada": false,
-          "acierto": null,
+          "resuelta_motivo": "gol_fav",
+          "resolucion_notificada": true,
+          "acierto": false,
           "presion_lado": 17.279222526644897,
           "nivel_local": 4.804755530398284,
           "nivel_visitante": 5.881310703542891,
@@ -16722,7 +16722,8 @@
           "color": "🟡",
           "n": 6
         }
-      }
+      },
+      "aviso_final_enviado": true
     },
     {
       "partido": "LASK Linz vs Fenerbahce",
@@ -21449,7 +21450,8 @@
         }
       ],
       "alertas_enviadas": [],
-      "diferencia_maxima_alcanzada": 0
+      "diferencia_maxima_alcanzada": 0,
+      "aviso_final_enviado": true
     },
     {
       "partido": "FC Andorra vs Mallorca",
@@ -22833,11 +22835,11 @@
           ],
           "lado": "rival",
           "criterio": "siguiente_gol",
-          "estado": "pendiente",
+          "estado": "fallo",
           "resuelta_minuto": null,
-          "resuelta_motivo": null,
-          "resolucion_notificada": false,
-          "acierto": null,
+          "resuelta_motivo": "sin_mas_goles",
+          "resolucion_notificada": true,
+          "acierto": false,
           "presion_lado": 16.502002986627176,
           "nivel_local": 5.420248654738744,
           "nivel_visitante": 5.200400935701187,
@@ -22857,7 +22859,8 @@
           "color": "🟡",
           "n": 6
         }
-      }
+      },
+      "aviso_final_enviado": true
     },
     {
       "partido": "Granada vs Tenerife",
@@ -24261,7 +24264,8 @@
         }
       ],
       "alertas_enviadas": [],
-      "diferencia_maxima_alcanzada": 0
+      "diferencia_maxima_alcanzada": 0,
+      "aviso_final_enviado": true
     },
     {
       "partido": "Independiente Santa Fe vs Independiente Medellín",
