@@ -5625,7 +5625,8 @@
         }
       ],
       "alertas_enviadas": [],
-      "diferencia_maxima_alcanzada": 0
+      "diferencia_maxima_alcanzada": 0,
+      "aviso_final_enviado": true
     },
     {
       "partido": "Hapoel Be'er vs Juventus",
@@ -8646,7 +8647,8 @@
         }
       ],
       "alertas_enviadas": [],
-      "diferencia_maxima_alcanzada": 0
+      "diferencia_maxima_alcanzada": 0,
+      "aviso_final_enviado": true
     },
     {
       "partido": "NK Celje vs Olympiacos",
@@ -14952,7 +14954,8 @@
           "color": "🟡",
           "n": 4
         }
-      }
+      },
+      "aviso_final_enviado": true
     },
     {
       "partido": "Trabzonspor vs Jablonec",
@@ -16523,7 +16526,8 @@
           "color": "🟡",
           "n": 4
         }
-      }
+      },
+      "aviso_final_enviado": true
     },
     {
       "partido": "Lech Poznan vs Ferencvaros",
