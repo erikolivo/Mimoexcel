@@ -46512,5 +46512,615 @@
   "v3|21761|all": {
     "fecha_cache": "2026-12-06T11:32:04.182646",
     "historial": []
+  },
+  "v3|7249|all": {
+    "fecha_cache": "2026-12-10T11:33:41.123717",
+    "historial": [
+      {
+        "id": "401871307",
+        "fecha": "2026-05-03",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7245",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401871310",
+        "fecha": "2026-05-07",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "884",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401871316",
+        "fecha": "2026-05-16",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "884",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401871318",
+        "fecha": "2026-05-19",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7245",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401873479",
+        "fecha": "2026-05-22",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7242",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401873480",
+        "fecha": "2026-05-24",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7242",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401874440",
+        "fecha": "2026-07-31",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "862",
+        "competicion": "concacaf.central.american.cup"
+      },
+      {
+        "id": "401897989",
+        "fecha": "2026-08-04",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "132448",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401897986",
+        "fecha": "2026-08-08",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7243",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401877926",
+        "fecha": "2026-08-14",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "7253",
+        "competicion": "concacaf.central.american.cup"
+      },
+      {
+        "id": "401897984",
+        "fecha": "2026-08-16",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "11677",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401878119",
+        "fecha": "2026-08-20",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7225",
+        "competicion": "concacaf.central.american.cup"
+      },
+      {
+        "id": "401897962",
+        "fecha": "2026-08-23",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7245",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401878116",
+        "fecha": "2026-08-27",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "9945",
+        "competicion": "concacaf.central.american.cup"
+      },
+      {
+        "id": "401897960",
+        "fecha": "2026-08-29",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "131282",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401915343",
+        "fecha": "2026-09-06",
+        "goles_favor": 5,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "132449",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401914716",
+        "fecha": "2026-09-11",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "2057",
+        "competicion": "concacaf.central.american.cup"
+      },
+      {
+        "id": "401915258",
+        "fecha": "2026-09-13",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "884",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401914715",
+        "fecha": "2026-09-18",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2057",
+        "competicion": "concacaf.central.american.cup"
+      },
+      {
+        "id": "401915253",
+        "fecha": "2026-09-21",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17939",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401915420",
+        "fecha": "2026-10-11",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "18809",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401926753",
+        "fecha": "2026-10-15",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21583",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401922488",
+        "fecha": "2026-10-21",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7225",
+        "competicion": "concacaf.central.american.cup"
+      },
+      {
+        "id": "401926746",
+        "fecha": "2026-10-25",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "132448",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401922484",
+        "fecha": "2026-10-28",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7225",
+        "competicion": "concacaf.central.american.cup"
+      },
+      {
+        "id": "401926726",
+        "fecha": "2026-11-01",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7242",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401926714",
+        "fecha": "2026-11-06",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7243",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401926709",
+        "fecha": "2026-11-09",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "11677",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401926707",
+        "fecha": "2026-11-22",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "7245",
+        "competicion": "hon.1"
+      },
+      {
+        "id": "401926705",
+        "fecha": "2026-11-29",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "131282",
+        "competicion": "hon.1"
+      }
+    ]
+  },
+  "v3|20705|all": {
+    "fecha_cache": "2026-12-10T11:33:41.860739",
+    "historial": [
+      {
+        "id": "762304",
+        "fecha": "2026-02-22",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7237",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "762307",
+        "fecha": "2026-03-02",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "9361",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "762314",
+        "fecha": "2026-03-06",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "858",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "762319",
+        "fecha": "2026-03-10",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7234",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "762324",
+        "fecha": "2026-03-15",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "859",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "762325",
+        "fecha": "2026-03-21",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "18762",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "762334",
+        "fecha": "2026-04-03",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7239",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "762339",
+        "fecha": "2026-04-12",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2057",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "762344",
+        "fecha": "2026-04-19",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "7237",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "762349",
+        "fecha": "2026-04-22",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "9361",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "762351",
+        "fecha": "2026-04-26",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "862",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876880",
+        "fecha": "2026-07-26",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "2057",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876876",
+        "fecha": "2026-08-01",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7237",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876875",
+        "fecha": "2026-08-08",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7239",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401906047",
+        "fecha": "2026-08-13",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "131581",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401876868",
+        "fecha": "2026-08-18",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "132447",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876867",
+        "fecha": "2026-08-23",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "862",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876898",
+        "fecha": "2026-08-29",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "131790",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876859",
+        "fecha": "2026-09-07",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "859",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876852",
+        "fecha": "2026-09-13",
+        "goles_favor": 4,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "858",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876849",
+        "fecha": "2026-09-19",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "7234",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876844",
+        "fecha": "2026-10-10",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7239",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876842",
+        "fecha": "2026-10-16",
+        "goles_favor": 0,
+        "goles_contra": 6,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "858",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876836",
+        "fecha": "2026-10-20",
+        "goles_favor": 3,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "859",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876832",
+        "fecha": "2026-10-24",
+        "goles_favor": 4,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "132447",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876828",
+        "fecha": "2026-11-01",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "862",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876824",
+        "fecha": "2026-11-04",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7234",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876820",
+        "fecha": "2026-11-08",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "2057",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876887",
+        "fecha": "2026-11-22",
+        "goles_favor": 4,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "131790",
+        "competicion": "crc.1"
+      },
+      {
+        "id": "401876812",
+        "fecha": "2026-11-29",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7237",
+        "competicion": "crc.1"
+      }
+    ]
   }
 }
