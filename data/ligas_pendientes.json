@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "ligas": [
     {
       "pais": "",
@@ -50,10 +50,10 @@
       "pais": "",
       "liga": "Liga F",
       "liga_id": "20956",
-      "veces_visto": 756,
+      "veces_visto": 761,
       "ejemplo_partido": "Deportivo vs Real Madrid",
       "fixture_id": "401882522",
-      "ultimo_visto": "2026-12-12"
+      "ultimo_visto": "2026-12-13"
     },
     {
       "pais": "",
@@ -68,10 +68,10 @@
       "pais": "",
       "liga": "Women's Super League",
       "liga_id": "8097",
-      "veces_visto": 600,
+      "veces_visto": 604,
       "ejemplo_partido": "West Ham United vs London City Lionesses",
       "fixture_id": "401902921",
-      "ultimo_visto": "2026-12-12"
+      "ultimo_visto": "2026-12-13"
     },
     {
       "pais": "",
@@ -203,10 +203,10 @@
       "pais": "",
       "liga": "A-League Women",
       "liga_id": "18992",
-      "veces_visto": 329,
+      "veces_visto": 330,
       "ejemplo_partido": "Newcastle Jets  vs Perth Glory",
       "fixture_id": "401913254",
-      "ultimo_visto": "2026-12-12"
+      "ultimo_visto": "2026-12-13"
     },
     {
       "pais": "",
@@ -1452,6 +1452,15 @@
     },
     {
       "pais": "",
+      "liga": "Women's FA Cup, Third Round",
+      "liga_id": "20226",
+      "veces_visto": 17,
+      "ejemplo_partido": "Norwich City vs Bristol City",
+      "fixture_id": "401934695",
+      "ultimo_visto": "2026-12-13"
+    },
+    {
+      "pais": "",
       "liga": "AFCON Qualifying, Group G",
       "liga_id": "8315",
       "veces_visto": 16,
@@ -1740,6 +1749,15 @@
     },
     {
       "pais": "",
+      "liga": "Dutch Vrouwen KNVB Beker, Round of 16",
+      "liga_id": "20115",
+      "veces_visto": 3,
+      "ejemplo_partido": "FC Twente vs PEC Zwolle",
+      "fixture_id": "401930896",
+      "ultimo_visto": "2026-12-13"
+    },
+    {
+      "pais": "",
       "liga": "Concacaf Central American Cup, Quarterfinals - 1st Leg",
       "liga_id": "22947",
       "veces_visto": 2,
@@ -1782,24 +1800,6 @@
       "ejemplo_partido": "Namibia vs Congo",
       "fixture_id": "401920057",
       "ultimo_visto": "2026-09-24"
-    },
-    {
-      "pais": "",
-      "liga": "AFCON Qualifying, 2027 Africa Cup of Nations Qualifying - Group G",
-      "liga_id": "8315",
-      "veces_visto": 2,
-      "ejemplo_partido": "Ivory Coast vs Ghana",
-      "fixture_id": "401920050",
-      "ultimo_visto": "2026-09-24"
-    },
-    {
-      "pais": "",
-      "liga": "Copa Colombia, Stage 1B",
-      "liga_id": "8313",
-      "veces_visto": 2,
-      "ejemplo_partido": "Unión Magdalena vs Independiente Santa Fe",
-      "fixture_id": "401871780",
-      "ultimo_visto": "2026-09-25"
     }
   ]
 }
