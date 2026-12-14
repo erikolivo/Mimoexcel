@@ -43388,28 +43388,8 @@
     ]
   },
   "v3|5674|all": {
-    "fecha_cache": "2026-12-04T11:33:41.794143",
+    "fecha_cache": "2026-12-14T11:30:35.449822",
     "historial": [
-      {
-        "id": "743788",
-        "fecha": "2025-10-11",
-        "goles_favor": 1,
-        "goles_contra": 1,
-        "es_local": false,
-        "resultado": "E",
-        "rival_id": "5663",
-        "competicion": "usa.ncaa.m.1"
-      },
-      {
-        "id": "740371",
-        "fecha": "2025-10-16",
-        "goles_favor": 1,
-        "goles_contra": 1,
-        "es_local": true,
-        "resultado": "E",
-        "rival_id": "5614",
-        "competicion": "usa.ncaa.m.1"
-      },
       {
         "id": "743790",
         "fecha": "2025-10-19",
@@ -43688,6 +43668,26 @@
         "es_local": true,
         "resultado": "E",
         "rival_id": "5642",
+        "competicion": "usa.ncaa.m.1"
+      },
+      {
+        "id": "401932619",
+        "fecha": "2026-12-05",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "5585",
+        "competicion": "usa.ncaa.m.1"
+      },
+      {
+        "id": "401932624",
+        "fecha": "2026-12-12",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "5603",
         "competicion": "usa.ncaa.m.1"
       }
     ]
