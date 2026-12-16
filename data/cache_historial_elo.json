@@ -32791,7 +32791,7 @@
     "historial": []
   },
   "17998|2026-11": {
-    "fecha_cache": "2026-12-09T11:31:29.999334",
+    "fecha_cache": "2026-12-16T14:41:13.883328",
     "historial": [
       {
         "id": "401925416",
@@ -32806,7 +32806,7 @@
     ]
   },
   "17998|2026-10": {
-    "fecha_cache": "2026-12-09T11:31:29.999334",
+    "fecha_cache": "2026-12-16T14:41:13.883328",
     "historial": [
       {
         "id": "401925435",
@@ -67080,7 +67080,7 @@
     ]
   },
   "131703|2026-11": {
-    "fecha_cache": "2026-11-24T14:46:29.082192",
+    "fecha_cache": "2026-12-16T14:41:15.350387",
     "historial": [
       {
         "id": "401925419",
@@ -67111,11 +67111,21 @@
         "resultado": "E",
         "rival_id": "8897",
         "competicion": "all"
+      },
+      {
+        "id": "401925407",
+        "fecha": "2026-11-24",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "18004",
+        "competicion": "all"
       }
     ]
   },
   "131703|2026-10": {
-    "fecha_cache": "2026-11-24T14:46:29.082192",
+    "fecha_cache": "2026-12-16T14:41:15.350387",
     "historial": [
       {
         "id": "401925440",
@@ -110487,7 +110497,7 @@
     "historial": []
   },
   "17998|2026-12": {
-    "fecha_cache": "2026-12-09T11:31:29.999334",
+    "fecha_cache": "2026-12-16T14:41:13.883328",
     "historial": [
       {
         "id": "401925401",
@@ -110497,6 +110507,16 @@
         "es_local": true,
         "resultado": "D",
         "rival_id": "18851",
+        "competicion": "all"
+      },
+      {
+        "id": "401925395",
+        "fecha": "2026-12-09",
+        "goles_favor": 3,
+        "goles_contra": 5,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "18003",
         "competicion": "all"
       }
     ]
@@ -119368,6 +119388,21 @@
         "resultado": "E",
         "rival_id": "22522",
         "competicion": "jpn.1"
+      }
+    ]
+  },
+  "131703|2026-12": {
+    "fecha_cache": "2026-12-16T14:41:15.350387",
+    "historial": [
+      {
+        "id": "401925393",
+        "fecha": "2026-12-10",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "17997",
+        "competicion": "all"
       }
     ]
   }
