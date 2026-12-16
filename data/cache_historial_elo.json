@@ -82714,7 +82714,7 @@
     ]
   },
   "793|2026-11": {
-    "fecha_cache": "2026-12-03T15:13:41.035017",
+    "fecha_cache": "2026-12-16T15:26:39.218367",
     "historial": [
       {
         "id": "401900443",
@@ -82729,7 +82729,7 @@
     ]
   },
   "793|2026-10": {
-    "fecha_cache": "2026-12-03T15:13:41.035017",
+    "fecha_cache": "2026-12-16T15:26:39.218367",
     "historial": [
       {
         "id": "401900906",
@@ -101338,8 +101338,29 @@
     "historial": []
   },
   "793|2026-12": {
-    "fecha_cache": "2026-12-03T15:13:41.035017",
-    "historial": []
+    "fecha_cache": "2026-12-16T15:26:39.218367",
+    "historial": [
+      {
+        "id": "401900440",
+        "fecha": "2026-12-03",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "8363",
+        "competicion": "all"
+      },
+      {
+        "id": "401900858",
+        "fecha": "2026-12-12",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "817",
+        "competicion": "all"
+      }
+    ]
   },
   "8363|2026-12": {
     "fecha_cache": "2026-12-03T15:13:41.785897",
@@ -114492,7 +114513,7 @@
     ]
   },
   "130899|2026-12": {
-    "fecha_cache": "2026-12-12T11:32:07.144645",
+    "fecha_cache": "2026-12-16T15:26:40.519309",
     "historial": [
       {
         "id": "401900863",
@@ -114503,11 +114524,21 @@
         "resultado": "D",
         "rival_id": "22028",
         "competicion": "all"
+      },
+      {
+        "id": "401900855",
+        "fecha": "2026-12-12",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "18459",
+        "competicion": "all"
       }
     ]
   },
   "130899|2026-11": {
-    "fecha_cache": "2026-12-12T11:32:07.144645",
+    "fecha_cache": "2026-12-16T15:26:40.519309",
     "historial": [
       {
         "id": "401900873",
@@ -114522,7 +114553,7 @@
     ]
   },
   "130899|2026-10": {
-    "fecha_cache": "2026-12-12T11:32:07.144645",
+    "fecha_cache": "2026-12-16T15:26:40.519309",
     "historial": [
       {
         "id": "401900910",
