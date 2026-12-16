@@ -14342,7 +14342,7 @@
     ]
   },
   "7102|2026-11": {
-    "fecha_cache": "2026-12-06T11:31:17.504446",
+    "fecha_cache": "2026-12-16T11:22:58.090650",
     "historial": [
       {
         "id": "401877581",
@@ -25808,7 +25808,7 @@
     "historial": []
   },
   "7476|2026-11": {
-    "fecha_cache": "2026-11-24T11:32:10.620182",
+    "fecha_cache": "2026-12-16T11:22:58.720054",
     "historial": [
       {
         "id": "401912604",
@@ -25839,6 +25839,26 @@
         "resultado": "D",
         "rival_id": "7111",
         "competicion": "all"
+      },
+      {
+        "id": "401912609",
+        "fecha": "2026-11-24",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "5323",
+        "competicion": "all"
+      },
+      {
+        "id": "401877525",
+        "fecha": "2026-11-28",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7114",
+        "competicion": "jpn.1"
       }
     ]
   },
@@ -107080,7 +107100,7 @@
     ]
   },
   "7102|2026-12": {
-    "fecha_cache": "2026-12-06T11:31:17.504446",
+    "fecha_cache": "2026-12-16T11:22:58.090650",
     "historial": [
       {
         "id": "401912592",
@@ -107091,6 +107111,26 @@
         "resultado": "D",
         "rival_id": "7119",
         "competicion": "all"
+      },
+      {
+        "id": "401877511",
+        "fecha": "2026-12-06",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7116",
+        "competicion": "all"
+      },
+      {
+        "id": "401877496",
+        "fecha": "2026-12-12",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "3393",
+        "competicion": "jpn.1"
       }
     ]
   },
@@ -119293,6 +119333,41 @@
         "resultado": "E",
         "rival_id": "22437",
         "competicion": "all"
+      }
+    ]
+  },
+  "7476|2026-12": {
+    "fecha_cache": "2026-12-16T11:22:58.720054",
+    "historial": [
+      {
+        "id": "401912594",
+        "fecha": "2026-12-01",
+        "goles_favor": 5,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "131375",
+        "competicion": "all"
+      },
+      {
+        "id": "401877521",
+        "fecha": "2026-12-06",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7107",
+        "competicion": "all"
+      },
+      {
+        "id": "401877506",
+        "fecha": "2026-12-13",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "22522",
+        "competicion": "jpn.1"
       }
     ]
   }
