@@ -48380,5 +48380,430 @@
         "competicion": "esp.copa_del_rey"
       }
     ]
+  },
+  "v3|7049|all": {
+    "fecha_cache": "2026-12-17T11:30:02.839874",
+    "historial": [
+      {
+        "id": "401907267",
+        "fecha": "2026-09-01",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "8510",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "401916914",
+        "fecha": "2026-09-22",
+        "goles_favor": 4,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "10600",
+        "competicion": "ned.cup"
+      },
+      {
+        "id": "401925175",
+        "fecha": "2026-10-27",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "2726",
+        "competicion": "ned.cup"
+      }
+    ]
+  },
+  "v3|2724|all": {
+    "fecha_cache": "2026-12-17T11:30:03.505657",
+    "historial": [
+      {
+        "id": "750784",
+        "fecha": "2025-07-20",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "436",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "759162",
+        "fecha": "2025-10-18",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "21613",
+        "competicion": "por.taca.portugal"
+      },
+      {
+        "id": "760100",
+        "fecha": "2025-11-22",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "22058",
+        "competicion": "por.taca.portugal"
+      },
+      {
+        "id": "762057",
+        "fecha": "2025-12-17",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "22068",
+        "competicion": "por.taca.portugal"
+      },
+      {
+        "id": "401842371",
+        "fecha": "2026-01-11",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "21615",
+        "competicion": "por.taca.portugal"
+      },
+      {
+        "id": "401913550",
+        "fecha": "2026-09-19",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "22066",
+        "competicion": "por.taca.portugal"
+      },
+      {
+        "id": "401924405",
+        "fecha": "2026-10-17",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21692",
+        "competicion": "por.taca.portugal"
+      },
+      {
+        "id": "401931819",
+        "fecha": "2026-11-22",
+        "goles_favor": 4,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21624",
+        "competicion": "por.taca.portugal"
+      }
+    ]
+  },
+  "v3|12706|all": {
+    "fecha_cache": "2026-12-17T11:30:05.971713",
+    "historial": [
+      {
+        "id": "750326",
+        "fecha": "2025-10-26",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2250",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750331",
+        "fecha": "2025-11-02",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "22064",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750343",
+        "fecha": "2025-11-08",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "5309",
+        "competicion": "por.1"
+      },
+      {
+        "id": "760095",
+        "fecha": "2025-11-23",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "21600",
+        "competicion": "por.taca.portugal"
+      },
+      {
+        "id": "750345",
+        "fecha": "2025-11-29",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "3699",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750361",
+        "fecha": "2025-12-07",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "437",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750369",
+        "fecha": "2025-12-15",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "3472",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750378",
+        "fecha": "2025-12-21",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "21581",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750392",
+        "fecha": "2026-01-03",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "15784",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750387",
+        "fecha": "2026-01-11",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "3696",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750404",
+        "fecha": "2026-01-18",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "2994",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750415",
+        "fecha": "2026-01-25",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "12698",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750417",
+        "fecha": "2026-02-01",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "1929",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750427",
+        "fecha": "2026-02-07",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "12216",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750438",
+        "fecha": "2026-02-13",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "21613",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750448",
+        "fecha": "2026-02-20",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21610",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750460",
+        "fecha": "2026-03-01",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "12215",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750470",
+        "fecha": "2026-03-09",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "3822",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750488",
+        "fecha": "2026-03-21",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "22064",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750497",
+        "fecha": "2026-04-03",
+        "goles_favor": 0,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "5309",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750501",
+        "fecha": "2026-04-13",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "3699",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750510",
+        "fecha": "2026-04-19",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "437",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750516",
+        "fecha": "2026-04-25",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "3472",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750478",
+        "fecha": "2026-04-29",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "2250",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750527",
+        "fecha": "2026-05-03",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21581",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750534",
+        "fecha": "2026-05-11",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "3696",
+        "competicion": "por.1"
+      },
+      {
+        "id": "750543",
+        "fecha": "2026-05-16",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "15784",
+        "competicion": "por.1"
+      },
+      {
+        "id": "401906018",
+        "fecha": "2026-09-19",
+        "goles_favor": 5,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "21694",
+        "competicion": "por.taca.portugal"
+      },
+      {
+        "id": "401924426",
+        "fecha": "2026-10-18",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21613",
+        "competicion": "por.taca.portugal"
+      },
+      {
+        "id": "401931805",
+        "fecha": "2026-11-21",
+        "goles_favor": 5,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "22064",
+        "competicion": "por.taca.portugal"
+      }
+    ]
   }
 }
