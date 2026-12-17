@@ -50,7 +50,7 @@
       "pais": "",
       "liga": "Liga F",
       "liga_id": "20956",
-      "veces_visto": 823,
+      "veces_visto": 824,
       "ejemplo_partido": "Deportivo vs Real Madrid",
       "fixture_id": "401882522",
       "ultimo_visto": "2026-12-16"
@@ -59,7 +59,7 @@
       "pais": "",
       "liga": "WSL Players Cup, League Phase",
       "liga_id": "23390",
-      "veces_visto": 666,
+      "veces_visto": 677,
       "ejemplo_partido": "Crystal Palace vs Watford",
       "fixture_id": "401923288",
       "ultimo_visto": "2026-12-16"
@@ -102,6 +102,15 @@
     },
     {
       "pais": "",
+      "liga": "UEFA Women's Champions League, League Phase",
+      "liga_id": "19483",
+      "veces_visto": 520,
+      "ejemplo_partido": "Bayern Munich vs Manchester City",
+      "fixture_id": "401917018",
+      "ultimo_visto": "2026-12-16"
+    },
+    {
+      "pais": "",
       "liga": "Men's International Friendly",
       "liga_id": "3922",
       "veces_visto": 517,
@@ -117,15 +126,6 @@
       "ejemplo_partido": "AS Cannes vs Le Puy",
       "fixture_id": "401934489",
       "ultimo_visto": "2026-11-29"
-    },
-    {
-      "pais": "",
-      "liga": "UEFA Women's Champions League, League Phase",
-      "liga_id": "19483",
-      "veces_visto": 511,
-      "ejemplo_partido": "Bayern Munich vs Manchester City",
-      "fixture_id": "401917018",
-      "ultimo_visto": "2026-12-16"
     },
     {
       "pais": "",
@@ -1758,6 +1758,15 @@
     },
     {
       "pais": "",
+      "liga": "KNVB Beker, Second Round",
+      "liga_id": "3957",
+      "veces_visto": 3,
+      "ejemplo_partido": "GVVV vs Feyenoord Rotterdam",
+      "fixture_id": "401932626",
+      "ultimo_visto": "2026-12-16"
+    },
+    {
+      "pais": "",
       "liga": "Concacaf Central American Cup, Quarterfinals - 1st Leg",
       "liga_id": "22947",
       "veces_visto": 2,
@@ -1791,15 +1800,6 @@
       "ejemplo_partido": "Alianza FC vs FC Motagua",
       "fixture_id": "401914484",
       "ultimo_visto": "2026-09-17"
-    },
-    {
-      "pais": "",
-      "liga": "AFCON Qualifying, 2027 Africa Cup of Nations Qualifying - Group J",
-      "liga_id": "8315",
-      "veces_visto": 2,
-      "ejemplo_partido": "Namibia vs Congo",
-      "fixture_id": "401920057",
-      "ultimo_visto": "2026-09-24"
     }
   ]
 }
