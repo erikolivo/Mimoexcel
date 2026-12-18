@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "ligas": [
     {
       "pais": "",
@@ -95,10 +95,10 @@
       "pais": "",
       "liga": "Première Ligue",
       "liga_id": "20955",
-      "veces_visto": 552,
+      "veces_visto": 553,
       "ejemplo_partido": "Paris Saint-Germain vs Strasbourg",
       "fixture_id": "401885667",
-      "ultimo_visto": "2026-12-12"
+      "ultimo_visto": "2026-12-18"
     },
     {
       "pais": "",
@@ -1650,6 +1650,15 @@
     },
     {
       "pais": "",
+      "liga": "Coupe de France, Round of 64",
+      "liga_id": "3952",
+      "veces_visto": 9,
+      "ejemplo_partido": "Nice vs Toulouse",
+      "fixture_id": "401937565",
+      "ultimo_visto": "2026-12-18"
+    },
+    {
+      "pais": "",
       "liga": "CAF Champions League, First Preliminary Round",
       "liga_id": "2391",
       "veces_visto": 8,
@@ -1791,15 +1800,6 @@
       "ejemplo_partido": "AZSV  vs Saestum II",
       "fixture_id": "401917361",
       "ultimo_visto": "2026-09-16"
-    },
-    {
-      "pais": "",
-      "liga": "Concacaf Central American Cup, Quarterfinals - 2nd Leg",
-      "liga_id": "22947",
-      "veces_visto": 2,
-      "ejemplo_partido": "Alianza FC vs FC Motagua",
-      "fixture_id": "401914484",
-      "ultimo_visto": "2026-09-17"
     }
   ]
 }
