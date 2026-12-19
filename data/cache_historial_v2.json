@@ -32484,7 +32484,7 @@
     ]
   },
   "v3|9010|all": {
-    "fecha_cache": "2026-11-28T11:30:45.393375",
+    "fecha_cache": "2026-12-19T11:33:21.427080",
     "historial": [
       {
         "id": "401932771",
@@ -32494,6 +32494,16 @@
         "es_local": false,
         "resultado": "V",
         "rival_id": "134084",
+        "competicion": "fra.coupe_de_france"
+      },
+      {
+        "id": "401934480",
+        "fecha": "2026-11-28",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "3335",
         "competicion": "fra.coupe_de_france"
       }
     ]
@@ -33054,7 +33064,7 @@
     ]
   },
   "v3|11880|all": {
-    "fecha_cache": "2026-11-28T11:31:23.351483",
+    "fecha_cache": "2026-12-19T11:33:20.940545",
     "historial": [
       {
         "id": "401932768",
@@ -33064,6 +33074,16 @@
         "es_local": false,
         "resultado": "V",
         "rival_id": "2927",
+        "competicion": "fra.coupe_de_france"
+      },
+      {
+        "id": "401934497",
+        "fecha": "2026-11-28",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "9017",
         "competicion": "fra.coupe_de_france"
       }
     ]
@@ -33134,7 +33154,7 @@
     ]
   },
   "v3|10689|all": {
-    "fecha_cache": "2026-11-28T11:31:24.495183",
+    "fecha_cache": "2026-12-19T11:32:51.673865",
     "historial": [
       {
         "id": "401932830",
@@ -33144,6 +33164,16 @@
         "es_local": true,
         "resultado": "V",
         "rival_id": "7869",
+        "competicion": "fra.coupe_de_france"
+      },
+      {
+        "id": "401934477",
+        "fecha": "2026-11-28",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "4744",
         "competicion": "fra.coupe_de_france"
       }
     ]
@@ -33179,7 +33209,7 @@
     ]
   },
   "v3|21303|all": {
-    "fecha_cache": "2026-11-28T11:31:25.403569",
+    "fecha_cache": "2026-12-19T11:33:19.895545",
     "historial": [
       {
         "id": "401932832",
@@ -33189,6 +33219,16 @@
         "es_local": false,
         "resultado": "V",
         "rival_id": "16916",
+        "competicion": "fra.coupe_de_france"
+      },
+      {
+        "id": "401934479",
+        "fecha": "2026-11-28",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "134145",
         "competicion": "fra.coupe_de_france"
       }
     ]
@@ -44013,7 +44053,7 @@
     ]
   },
   "v3|8062|all": {
-    "fecha_cache": "2026-12-12T11:33:04.570222",
+    "fecha_cache": "2026-12-19T11:33:03.966918",
     "historial": [
       {
         "id": "738666",
@@ -44123,6 +44163,16 @@
         "es_local": true,
         "resultado": "V",
         "rival_id": "22429",
+        "competicion": "caf.confed"
+      },
+      {
+        "id": "401932124",
+        "fecha": "2026-12-12",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "20853",
         "competicion": "caf.confed"
       }
     ]
@@ -47467,8 +47517,19 @@
     ]
   },
   "v3|3885|all": {
-    "fecha_cache": "2026-12-12T11:31:59.802879",
-    "historial": []
+    "fecha_cache": "2026-12-19T11:32:52.115616",
+    "historial": [
+      {
+        "id": "401933616",
+        "fecha": "2026-12-12",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "132616",
+        "competicion": "club.friendly"
+      }
+    ]
   },
   "v3|132616|all": {
     "fecha_cache": "2026-12-12T11:32:00.763442",
@@ -49789,5 +49850,198 @@
         "competicion": "mex.w.1"
       }
     ]
+  },
+  "v3|134085|all": {
+    "fecha_cache": "2026-12-19T11:32:51.226506",
+    "historial": [
+      {
+        "id": "401932823",
+        "fecha": "2026-11-15",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "134123",
+        "competicion": "fra.coupe_de_france"
+      },
+      {
+        "id": "401934492",
+        "fecha": "2026-11-29",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20275",
+        "competicion": "fra.coupe_de_france"
+      }
+    ]
+  },
+  "v3|133828|all": {
+    "fecha_cache": "2026-12-19T11:32:52.550150",
+    "historial": []
+  },
+  "v3|7721|all": {
+    "fecha_cache": "2026-12-19T11:33:20.503196",
+    "historial": [
+      {
+        "id": "401932839",
+        "fecha": "2026-11-14",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "7732",
+        "competicion": "fra.coupe_de_france"
+      },
+      {
+        "id": "401934498",
+        "fecha": "2026-11-28",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "134099",
+        "competicion": "fra.coupe_de_france"
+      }
+    ]
+  },
+  "v3|22139|all": {
+    "fecha_cache": "2026-12-19T11:33:38.712282",
+    "historial": [
+      {
+        "id": "401933040",
+        "fecha": "2026-11-15",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "134124",
+        "competicion": "fra.coupe_de_france"
+      },
+      {
+        "id": "401934496",
+        "fecha": "2026-11-28",
+        "goles_favor": 4,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "20876",
+        "competicion": "fra.coupe_de_france"
+      }
+    ]
+  },
+  "v3|131686|all": {
+    "fecha_cache": "2026-12-19T11:33:49.211591",
+    "historial": [
+      {
+        "id": "401858704",
+        "fecha": "2026-02-25",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17333",
+        "competicion": "bra.copa_do_brazil"
+      }
+    ]
+  },
+  "v3|6196|all": {
+    "fecha_cache": "2026-12-19T11:33:56.957304",
+    "historial": [
+      {
+        "id": "732307",
+        "fecha": "2025-02-20",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "10357",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "401858669",
+        "fecha": "2026-02-25",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "19400",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "401864992",
+        "fecha": "2026-03-24",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "17710",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865009",
+        "fecha": "2026-03-29",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "17317",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865020",
+        "fecha": "2026-04-09",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "9970",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865027",
+        "fecha": "2026-04-15",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "4875",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865039",
+        "fecha": "2026-04-30",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "18191",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401871109",
+        "fecha": "2026-05-07",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7635",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401939214",
+        "fecha": "2026-12-12",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21867",
+        "competicion": "club.friendly"
+      }
+    ]
+  },
+  "v3|134205|all": {
+    "fecha_cache": "2026-12-19T11:33:57.318477",
+    "historial": []
   }
 }
