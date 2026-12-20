@@ -32829,7 +32829,7 @@
     ]
   },
   "v3|18400|all": {
-    "fecha_cache": "2026-11-28T11:30:56.739170",
+    "fecha_cache": "2026-12-20T11:35:09.577041",
     "historial": [
       {
         "id": "401932842",
@@ -32839,6 +32839,16 @@
         "es_local": false,
         "resultado": "E",
         "rival_id": "7296",
+        "competicion": "fra.coupe_de_france"
+      },
+      {
+        "id": "401934501",
+        "fecha": "2026-11-28",
+        "goles_favor": 6,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "134137",
         "competicion": "fra.coupe_de_france"
       }
     ]
@@ -33429,7 +33439,7 @@
     ]
   },
   "v3|7718|all": {
-    "fecha_cache": "2026-11-28T11:31:42.121781",
+    "fecha_cache": "2026-12-20T11:35:09.781498",
     "historial": [
       {
         "id": "762237",
@@ -33449,6 +33459,16 @@
         "es_local": false,
         "resultado": "V",
         "rival_id": "134125",
+        "competicion": "fra.coupe_de_france"
+      },
+      {
+        "id": "401934506",
+        "fecha": "2026-11-28",
+        "goles_favor": 4,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "7574",
         "competicion": "fra.coupe_de_france"
       }
     ]
@@ -50043,5 +50063,224 @@
   "v3|134205|all": {
     "fecha_cache": "2026-12-19T11:33:57.318477",
     "historial": []
+  },
+  "v3|9968|all": {
+    "fecha_cache": "2026-12-20T11:35:15.685363",
+    "historial": []
+  },
+  "v3|18424|all": {
+    "fecha_cache": "2026-12-20T11:35:15.907237",
+    "historial": [
+      {
+        "id": "733759",
+        "fecha": "2025-04-12",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7531",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733769",
+        "fecha": "2025-04-19",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "4774",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733777",
+        "fecha": "2025-04-28",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "18958",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733792",
+        "fecha": "2025-05-03",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "3459",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733797",
+        "fecha": "2025-05-10",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "4935",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733810",
+        "fecha": "2025-05-19",
+        "goles_favor": 3,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "9965",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733817",
+        "fecha": "2025-05-25",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "17715",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733831",
+        "fecha": "2025-06-01",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "17339",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733837",
+        "fecha": "2025-06-14",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "20896",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733855",
+        "fecha": "2025-06-28",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "11268",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733865",
+        "fecha": "2025-07-06",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "6214",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733874",
+        "fecha": "2025-07-13",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17131",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733878",
+        "fecha": "2025-07-21",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "3448",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733894",
+        "fecha": "2025-07-27",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "3461",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733897",
+        "fecha": "2025-08-04",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "4875",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733907",
+        "fecha": "2025-08-10",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18428",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733926",
+        "fecha": "2025-08-17",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7633",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733931",
+        "fecha": "2025-08-24",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "17333",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733945",
+        "fecha": "2025-08-30",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "17317",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "401858666",
+        "fecha": "2026-02-25",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "4909",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "401862688",
+        "fecha": "2026-03-13",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7635",
+        "competicion": "bra.copa_do_brazil"
+      }
+    ]
   }
 }
