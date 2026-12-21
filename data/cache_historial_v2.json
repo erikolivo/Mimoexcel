@@ -46036,8 +46036,29 @@
     ]
   },
   "v3|8170|all": {
-    "fecha_cache": "2026-12-06T11:31:45.039859",
-    "historial": []
+    "fecha_cache": "2026-12-21T11:33:57.683203",
+    "historial": [
+      {
+        "id": "401935607",
+        "fecha": "2026-12-06",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "2554",
+        "competicion": "nor.1.promotion.relegation"
+      },
+      {
+        "id": "401933619",
+        "fecha": "2026-12-17",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "21380",
+        "competicion": "nor.1.promotion.relegation"
+      }
+    ]
   },
   "v3|2554|all": {
     "fecha_cache": "2026-12-06T11:31:45.280473",
