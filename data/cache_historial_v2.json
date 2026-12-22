@@ -50303,5 +50303,680 @@
         "competicion": "bra.copa_do_brazil"
       }
     ]
+  },
+  "v3|232|all": {
+    "fecha_cache": "2026-12-22T11:31:22.030071",
+    "historial": [
+      {
+        "id": "401840935",
+        "fecha": "2026-04-11",
+        "goles_favor": 4,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "219",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401865592",
+        "fecha": "2026-04-16",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "9726",
+        "competicion": "concacaf.champions"
+      },
+      {
+        "id": "401840943",
+        "fecha": "2026-04-18",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "229",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401840954",
+        "fecha": "2026-04-23",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "216",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401840961",
+        "fecha": "2026-04-25",
+        "goles_favor": 5,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20702",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401869807",
+        "fecha": "2026-04-29",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "18986",
+        "competicion": "concacaf.champions"
+      },
+      {
+        "id": "401870486",
+        "fecha": "2026-05-03",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "219",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401869809",
+        "fecha": "2026-05-06",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18986",
+        "competicion": "concacaf.champions"
+      },
+      {
+        "id": "401870507",
+        "fecha": "2026-05-10",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "219",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401871783",
+        "fecha": "2026-05-31",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "223",
+        "competicion": "concacaf.champions"
+      },
+      {
+        "id": "401877044",
+        "fecha": "2026-07-17",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "10125",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401877034",
+        "fecha": "2026-07-26",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "15720",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401877024",
+        "fecha": "2026-08-01",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "222",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401863557",
+        "fecha": "2026-08-05",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "4771",
+        "competicion": "concacaf.leagues.cup"
+      },
+      {
+        "id": "401863593",
+        "fecha": "2026-08-08",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "17362",
+        "competicion": "concacaf.leagues.cup"
+      },
+      {
+        "id": "401863613",
+        "fecha": "2026-08-12",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "9727",
+        "competicion": "concacaf.leagues.cup"
+      },
+      {
+        "id": "401877016",
+        "fecha": "2026-08-16",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "216",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401877004",
+        "fecha": "2026-08-22",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "226",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876994",
+        "fecha": "2026-08-30",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "225",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876987",
+        "fecha": "2026-09-06",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "229",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876974",
+        "fecha": "2026-09-13",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "220",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876972",
+        "fecha": "2026-09-19",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17851",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876960",
+        "fecha": "2026-09-27",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "231",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876953",
+        "fecha": "2026-10-10",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "223",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876943",
+        "fecha": "2026-10-17",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "219",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876935",
+        "fecha": "2026-10-21",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "228",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876924",
+        "fecha": "2026-10-25",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "233",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876916",
+        "fecha": "2026-10-31",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "234",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876906",
+        "fecha": "2026-11-08",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "218",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401877048",
+        "fecha": "2026-11-22",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "227",
+        "competicion": "mex.1"
+      }
+    ]
+  },
+  "v3|17851|all": {
+    "fecha_cache": "2026-12-22T11:31:25.169847",
+    "historial": [
+      {
+        "id": "401840902",
+        "fecha": "2026-03-08",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "223",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401840906",
+        "fecha": "2026-03-14",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "220",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401840922",
+        "fecha": "2026-03-23",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "232",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401840923",
+        "fecha": "2026-04-04",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "231",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401840876",
+        "fecha": "2026-04-08",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "222",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401840933",
+        "fecha": "2026-04-11",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "10125",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401840947",
+        "fecha": "2026-04-19",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "228",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401840950",
+        "fecha": "2026-04-22",
+        "goles_favor": 2,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "233",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401840964",
+        "fecha": "2026-04-26",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "15720",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401877041",
+        "fecha": "2026-07-18",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "231",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401877031",
+        "fecha": "2026-07-25",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "219",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401877025",
+        "fecha": "2026-08-01",
+        "goles_favor": 1,
+        "goles_contra": 5,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "233",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401863556",
+        "fecha": "2026-08-05",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17362",
+        "competicion": "concacaf.leagues.cup"
+      },
+      {
+        "id": "401863594",
+        "fecha": "2026-08-08",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "9727",
+        "competicion": "concacaf.leagues.cup"
+      },
+      {
+        "id": "401863608",
+        "fecha": "2026-08-12",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "4771",
+        "competicion": "concacaf.leagues.cup"
+      },
+      {
+        "id": "401877017",
+        "fecha": "2026-08-16",
+        "goles_favor": 1,
+        "goles_contra": 6,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "220",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401877008",
+        "fecha": "2026-08-22",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "227",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876993",
+        "fecha": "2026-08-31",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "223",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876990",
+        "fecha": "2026-09-05",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "234",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876976",
+        "fecha": "2026-09-14",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "225",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876972",
+        "fecha": "2026-09-19",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "232",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876957",
+        "fecha": "2026-09-28",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "228",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876952",
+        "fecha": "2026-10-10",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "10125",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876939",
+        "fecha": "2026-10-18",
+        "goles_favor": 0,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "218",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876936",
+        "fecha": "2026-10-21",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "226",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876928",
+        "fecha": "2026-10-24",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "229",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876918",
+        "fecha": "2026-10-31",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "222",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401876910",
+        "fecha": "2026-11-07",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "15720",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401877053",
+        "fecha": "2026-11-21",
+        "goles_favor": 3,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "216",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401945610",
+        "fecha": "2026-12-19",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "3432",
+        "competicion": "club.friendly"
+      }
+    ]
+  },
+  "v3|21033|all": {
+    "fecha_cache": "2026-12-22T11:31:25.980311",
+    "historial": [
+      {
+        "id": "755793",
+        "fecha": "2025-09-02",
+        "goles_favor": 3,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "3129",
+        "competicion": "eng.trophy"
+      },
+      {
+        "id": "755796",
+        "fecha": "2025-09-16",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "3802",
+        "competicion": "eng.trophy"
+      },
+      {
+        "id": "755825",
+        "fecha": "2025-10-21",
+        "goles_favor": 2,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "285",
+        "competicion": "eng.trophy"
+      },
+      {
+        "id": "401906262",
+        "fecha": "2026-09-15",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "341",
+        "competicion": "eng.trophy"
+      },
+      {
+        "id": "401906367",
+        "fecha": "2026-09-22",
+        "goles_favor": 1,
+        "goles_contra": 5,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "307",
+        "competicion": "eng.trophy"
+      },
+      {
+        "id": "401906343",
+        "fecha": "2026-11-03",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "635",
+        "competicion": "eng.trophy"
+      }
+    ]
   }
 }
