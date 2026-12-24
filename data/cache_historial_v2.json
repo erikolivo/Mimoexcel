@@ -915,18 +915,8 @@
     ]
   },
   "v3|225|all": {
-    "fecha_cache": "2026-12-23T11:31:12.037840",
+    "fecha_cache": "2026-12-24T11:32:00.760385",
     "historial": [
-      {
-        "id": "401840879",
-        "fecha": "2026-02-28",
-        "goles_favor": 2,
-        "goles_contra": 2,
-        "es_local": false,
-        "resultado": "E",
-        "rival_id": "222",
-        "competicion": "mex.1"
-      },
       {
         "id": "401840888",
         "fecha": "2026-03-04",
@@ -1216,6 +1206,16 @@
         "resultado": "D",
         "rival_id": "228",
         "competicion": "mex.1"
+      },
+      {
+        "id": "401944366",
+        "fecha": "2026-12-23",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "9371",
+        "competicion": "club.friendly"
       }
     ]
   },
@@ -10074,18 +10074,8 @@
     ]
   },
   "v3|231|all": {
-    "fecha_cache": "2026-12-23T11:31:11.439248",
+    "fecha_cache": "2026-12-24T11:32:02.920828",
     "historial": [
-      {
-        "id": "401840892",
-        "fecha": "2026-03-05",
-        "goles_favor": 3,
-        "goles_contra": 1,
-        "es_local": true,
-        "resultado": "V",
-        "rival_id": "232",
-        "competicion": "mex.1"
-      },
       {
         "id": "401840898",
         "fecha": "2026-03-08",
@@ -10374,6 +10364,16 @@
         "es_local": false,
         "resultado": "V",
         "rival_id": "222",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401942555",
+        "fecha": "2026-12-23",
+        "goles_favor": 4,
+        "goles_contra": 5,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "229",
         "competicion": "club.friendly"
       }
     ]
@@ -51285,11 +51285,11 @@
     ]
   },
   "v3|134308|all": {
-    "fecha_cache": "2026-12-23T11:31:10.703453",
+    "fecha_cache": "2026-12-24T11:32:01.616304",
     "historial": []
   },
   "v3|17711|all": {
-    "fecha_cache": "2026-12-23T11:31:10.984389",
+    "fecha_cache": "2026-12-24T11:32:02.096081",
     "historial": []
   }
 }
