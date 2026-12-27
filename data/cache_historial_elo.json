@@ -35518,7 +35518,7 @@
     "historial": []
   },
   "5325|2026-11": {
-    "fecha_cache": "2026-12-12T11:31:54.163412",
+    "fecha_cache": "2026-12-27T09:25:38.466617",
     "historial": [
       {
         "id": "401892146",
@@ -35563,7 +35563,7 @@
     ]
   },
   "5325|2026-10": {
-    "fecha_cache": "2026-12-12T11:31:54.163412",
+    "fecha_cache": "2026-12-27T09:25:38.466617",
     "historial": [
       {
         "id": "401892159",
@@ -83174,7 +83174,7 @@
     ]
   },
   "5321|2026-11": {
-    "fecha_cache": "2026-11-26T11:30:05.077916",
+    "fecha_cache": "2026-12-27T09:25:37.205403",
     "historial": [
       {
         "id": "401892145",
@@ -83214,6 +83214,16 @@
         "es_local": false,
         "resultado": "D",
         "rival_id": "13696",
+        "competicion": "all"
+      },
+      {
+        "id": "401912741",
+        "fecha": "2026-11-26",
+        "goles_favor": 7,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "131377",
         "competicion": "all"
       }
     ]
@@ -117427,7 +117437,7 @@
     ]
   },
   "5325|2026-12": {
-    "fecha_cache": "2026-12-12T11:31:54.163412",
+    "fecha_cache": "2026-12-27T09:25:38.466617",
     "historial": [
       {
         "id": "401892125",
@@ -117437,6 +117447,16 @@
         "es_local": true,
         "resultado": "D",
         "rival_id": "5326",
+        "competicion": "all"
+      },
+      {
+        "id": "401892117",
+        "fecha": "2026-12-21",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "19340",
         "competicion": "all"
       }
     ]
@@ -128184,6 +128204,51 @@
         "es_local": false,
         "resultado": "V",
         "rival_id": "20281",
+        "competicion": "all"
+      }
+    ]
+  },
+  "5321|2026-12": {
+    "fecha_cache": "2026-12-27T09:25:37.205403",
+    "historial": [
+      {
+        "id": "401912736",
+        "fecha": "2026-12-03",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "8519",
+        "competicion": "all"
+      },
+      {
+        "id": "401892128",
+        "fecha": "2026-12-11",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "19340",
+        "competicion": "all"
+      },
+      {
+        "id": "401892157",
+        "fecha": "2026-12-15",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "5326",
+        "competicion": "all"
+      },
+      {
+        "id": "401892118",
+        "fecha": "2026-12-20",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "5323",
         "competicion": "all"
       }
     ]
