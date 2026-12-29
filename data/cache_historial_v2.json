@@ -51291,5 +51291,75 @@
   "v3|17711|all": {
     "fecha_cache": "2026-12-24T11:32:02.096081",
     "historial": []
+  },
+  "v3|131462|all": {
+    "fecha_cache": "2026-12-29T11:32:42.376810",
+    "historial": [
+      {
+        "id": "759774",
+        "fecha": "2025-10-28",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "10629",
+        "competicion": "esp.copa_del_rey"
+      }
+    ]
+  },
+  "v3|133049|all": {
+    "fecha_cache": "2026-12-29T11:32:42.743901",
+    "historial": [
+      {
+        "id": "401909229",
+        "fecha": "2026-08-15",
+        "goles_favor": 3,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "132940",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401911644",
+        "fecha": "2026-08-19",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17570",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401912536",
+        "fecha": "2026-08-22",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "6856",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401913955",
+        "fecha": "2026-08-27",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17888",
+        "competicion": "club.friendly"
+      },
+      {
+        "id": "401914133",
+        "fecha": "2026-08-29",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "133245",
+        "competicion": "club.friendly"
+      }
+    ]
   }
 }
