@@ -27371,48 +27371,8 @@
     ]
   },
   "v3|8352|all": {
-    "fecha_cache": "2026-11-22T02:40:53.003714",
+    "fecha_cache": "2026-12-29T09:06:56.715573",
     "historial": [
-      {
-        "id": "758419",
-        "fecha": "2025-10-18",
-        "goles_favor": 2,
-        "goles_contra": 2,
-        "es_local": false,
-        "resultado": "E",
-        "rival_id": "5322",
-        "competicion": "aus.1"
-      },
-      {
-        "id": "758425",
-        "fecha": "2025-10-26",
-        "goles_favor": 2,
-        "goles_contra": 1,
-        "es_local": true,
-        "resultado": "V",
-        "rival_id": "5326",
-        "competicion": "aus.1"
-      },
-      {
-        "id": "758432",
-        "fecha": "2025-11-02",
-        "goles_favor": 1,
-        "goles_contra": 1,
-        "es_local": false,
-        "resultado": "E",
-        "rival_id": "5325",
-        "competicion": "aus.1"
-      },
-      {
-        "id": "758436",
-        "fecha": "2025-11-08",
-        "goles_favor": 1,
-        "goles_contra": 2,
-        "es_local": true,
-        "resultado": "D",
-        "rival_id": "22344",
-        "competicion": "aus.1"
-      },
       {
         "id": "758440",
         "fecha": "2025-11-22",
@@ -27670,6 +27630,46 @@
         "goles_contra": 0,
         "es_local": false,
         "resultado": "E",
+        "rival_id": "22344",
+        "competicion": "aus.1"
+      },
+      {
+        "id": "401892134",
+        "fecha": "2026-11-22",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "19340",
+        "competicion": "aus.1"
+      },
+      {
+        "id": "401892131",
+        "fecha": "2026-12-06",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "5321",
+        "competicion": "aus.1"
+      },
+      {
+        "id": "401892123",
+        "fecha": "2026-12-13",
+        "goles_favor": 6,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "13696",
+        "competicion": "aus.1"
+      },
+      {
+        "id": "401892121",
+        "fecha": "2026-12-19",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
         "rival_id": "22344",
         "competicion": "aus.1"
       }
