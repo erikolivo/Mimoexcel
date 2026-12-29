@@ -7179,7 +7179,8 @@
         }
       ],
       "alertas_enviadas": [],
-      "diferencia_maxima_alcanzada": 0
+      "diferencia_maxima_alcanzada": 0,
+      "aviso_final_enviado": true
     },
     {
       "partido": "Burnley vs Lincoln City",
@@ -8793,7 +8794,8 @@
           "color": "🟡",
           "n": 6
         }
-      }
+      },
+      "aviso_final_enviado": true
     },
     {
       "partido": "Millwall vs Portsmouth",
@@ -10370,7 +10372,8 @@
         }
       ],
       "alertas_enviadas": [],
-      "diferencia_maxima_alcanzada": 0
+      "diferencia_maxima_alcanzada": 0,
+      "aviso_final_enviado": true
     },
     {
       "partido": "Swansea City vs Queens Park Rangers",
@@ -12008,7 +12011,8 @@
           "color": "🔴",
           "n": 6
         }
-      }
+      },
+      "aviso_final_enviado": true
     },
     {
       "partido": "Watford vs Wolverhampton Wanderers",
@@ -16157,7 +16161,8 @@
         }
       ],
       "alertas_enviadas": [],
-      "diferencia_maxima_alcanzada": 0
+      "diferencia_maxima_alcanzada": 0,
+      "aviso_final_enviado": true
     },
     {
       "partido": "Blackpool vs Bradford City",
@@ -20208,7 +20213,8 @@
         }
       ],
       "alertas_enviadas": [],
-      "diferencia_maxima_alcanzada": 0
+      "diferencia_maxima_alcanzada": 0,
+      "aviso_final_enviado": true
     },
     {
       "partido": "Stockport County vs Huddersfield Town",
@@ -21592,7 +21598,8 @@
           "color": "🟢",
           "n": 6
         }
-      }
+      },
+      "aviso_final_enviado": true
     },
     {
       "partido": "Wycombe Wanderers vs Stevenage",
@@ -28157,7 +28164,8 @@
           "color": "🟡",
           "n": 6
         }
-      }
+      },
+      "aviso_final_enviado": true
     },
     {
       "partido": "Wealdstone vs Eastleigh",
@@ -30092,6 +30100,73 @@
           },
           "periodo": 2,
           "estado_detalle": "Second Half"
+        },
+        {
+          "minuto": "70'",
+          "goles_local": 0,
+          "goles_visitante": 0,
+          "stats_local": {
+            "foulsCommitted": "10",
+            "yellowCards": "0",
+            "redCards": "0",
+            "offsides": "2",
+            "wonCorners": "4",
+            "saves": "2",
+            "possessionPct": "43",
+            "totalShots": "8",
+            "shotsOnTarget": "2",
+            "shotPct": "0.3",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "0",
+            "accuratePasses": "254",
+            "totalPasses": "313",
+            "passPct": "0.8",
+            "accurateCrosses": "1",
+            "totalCrosses": "13",
+            "crossPct": "0.1",
+            "totalLongBalls": "43",
+            "accurateLongBalls": "19",
+            "longballPct": "0.4",
+            "blockedShots": "2",
+            "effectiveTackles": "9",
+            "totalTackles": "16",
+            "tacklePct": "0.6",
+            "interceptions": "5",
+            "effectiveClearance": "13",
+            "totalClearance": "13"
+          },
+          "stats_visitante": {
+            "foulsCommitted": "7",
+            "yellowCards": "1",
+            "redCards": "0",
+            "offsides": "0",
+            "wonCorners": "2",
+            "saves": "2",
+            "possessionPct": "57",
+            "totalShots": "6",
+            "shotsOnTarget": "1",
+            "shotPct": "0.2",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "0",
+            "accuratePasses": "389",
+            "totalPasses": "431",
+            "passPct": "0.9",
+            "accurateCrosses": "1",
+            "totalCrosses": "7",
+            "crossPct": "0.1",
+            "totalLongBalls": "21",
+            "accurateLongBalls": "5",
+            "longballPct": "0.2",
+            "blockedShots": "2",
+            "effectiveTackles": "3",
+            "totalTackles": "5",
+            "tacklePct": "0.6",
+            "interceptions": "9",
+            "effectiveClearance": "21",
+            "totalClearance": "21"
+          },
+          "periodo": 2,
+          "estado_detalle": "Second Half"
         }
       ],
       "alertas_enviadas": [],
@@ -31262,6 +31337,73 @@
             "totalTackles": "12",
             "tacklePct": "0.8",
             "interceptions": "5",
+            "effectiveClearance": "13",
+            "totalClearance": "13"
+          },
+          "periodo": 2,
+          "estado_detalle": "Second Half"
+        },
+        {
+          "minuto": "72'",
+          "goles_local": 0,
+          "goles_visitante": 1,
+          "stats_local": {
+            "foulsCommitted": "9",
+            "yellowCards": "1",
+            "redCards": "0",
+            "offsides": "0",
+            "wonCorners": "1",
+            "saves": "4",
+            "possessionPct": "45.5",
+            "totalShots": "3",
+            "shotsOnTarget": "1",
+            "shotPct": "0.3",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "0",
+            "accuratePasses": "316",
+            "totalPasses": "363",
+            "passPct": "0.9",
+            "accurateCrosses": "3",
+            "totalCrosses": "14",
+            "crossPct": "0.2",
+            "totalLongBalls": "38",
+            "accurateLongBalls": "20",
+            "longballPct": "0.5",
+            "blockedShots": "1",
+            "effectiveTackles": "5",
+            "totalTackles": "9",
+            "tacklePct": "0.6",
+            "interceptions": "10",
+            "effectiveClearance": "16",
+            "totalClearance": "16"
+          },
+          "stats_visitante": {
+            "foulsCommitted": "13",
+            "yellowCards": "4",
+            "redCards": "0",
+            "offsides": "1",
+            "wonCorners": "1",
+            "saves": "1",
+            "possessionPct": "54.5",
+            "totalShots": "12",
+            "shotsOnTarget": "5",
+            "shotPct": "0.4",
+            "penaltyKickGoals": "0",
+            "penaltyKickShots": "1",
+            "accuratePasses": "391",
+            "totalPasses": "442",
+            "passPct": "0.9",
+            "accurateCrosses": "3",
+            "totalCrosses": "11",
+            "crossPct": "0.3",
+            "totalLongBalls": "40",
+            "accurateLongBalls": "20",
+            "longballPct": "0.5",
+            "blockedShots": "2",
+            "effectiveTackles": "10",
+            "totalTackles": "13",
+            "tacklePct": "0.8",
+            "interceptions": "6",
             "effectiveClearance": "13",
             "totalClearance": "13"
           },
