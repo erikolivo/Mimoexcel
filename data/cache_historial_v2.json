@@ -26726,28 +26726,8 @@
     ]
   },
   "v3|10125|all": {
-    "fecha_cache": "2026-11-21T03:39:54.020080",
+    "fecha_cache": "2026-12-30T11:33:38.434456",
     "historial": [
-      {
-        "id": "401840877",
-        "fecha": "2026-02-22",
-        "goles_favor": 1,
-        "goles_contra": 1,
-        "es_local": true,
-        "resultado": "E",
-        "rival_id": "20702",
-        "competicion": "mex.1"
-      },
-      {
-        "id": "401840880",
-        "fecha": "2026-02-28",
-        "goles_favor": 1,
-        "goles_contra": 1,
-        "es_local": true,
-        "resultado": "E",
-        "rival_id": "233",
-        "competicion": "mex.1"
-      },
       {
         "id": "401840893",
         "fecha": "2026-03-05",
@@ -27027,6 +27007,26 @@
         "resultado": "D",
         "rival_id": "229",
         "competicion": "mex.1"
+      },
+      {
+        "id": "401877052",
+        "fecha": "2026-11-21",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "226",
+        "competicion": "mex.1"
+      },
+      {
+        "id": "401942565",
+        "fecha": "2026-12-28",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "231",
+        "competicion": "club.friendly"
       }
     ]
   },
@@ -51285,7 +51285,7 @@
     ]
   },
   "v3|134308|all": {
-    "fecha_cache": "2026-12-24T11:32:01.616304",
+    "fecha_cache": "2026-12-30T11:33:50.995193",
     "historial": []
   },
   "v3|17711|all": {
@@ -51361,5 +51361,993 @@
         "competicion": "club.friendly"
       }
     ]
+  },
+  "v3|7531|all": {
+    "fecha_cache": "2026-12-30T11:33:39.148850",
+    "historial": [
+      {
+        "id": "730933",
+        "fecha": "2025-03-07",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "18191",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "733184",
+        "fecha": "2025-03-14",
+        "goles_favor": 5,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21389",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "730940",
+        "fecha": "2025-03-19",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "9967",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "733759",
+        "fecha": "2025-04-12",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "18424",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733770",
+        "fecha": "2025-04-21",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "9965",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733780",
+        "fecha": "2025-04-26",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "7633",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "735269",
+        "fecha": "2025-05-01",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "6273",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "733789",
+        "fecha": "2025-05-04",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "4935",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733803",
+        "fecha": "2025-05-11",
+        "goles_favor": 3,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "17715",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733813",
+        "fecha": "2025-05-17",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "17339",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "735292",
+        "fecha": "2025-05-21",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "6273",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "733825",
+        "fecha": "2025-05-24",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "4875",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733832",
+        "fecha": "2025-06-02",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "11268",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "730946",
+        "fecha": "2025-06-07",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "7634",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "733840",
+        "fecha": "2025-06-16",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18958",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733851",
+        "fecha": "2025-06-28",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "3448",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733862",
+        "fecha": "2025-07-05",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "17131",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "735080",
+        "fecha": "2025-07-09",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21901",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "733868",
+        "fecha": "2025-07-14",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "20896",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733885",
+        "fecha": "2025-07-20",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "3461",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733890",
+        "fecha": "2025-07-26",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17333",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "736500",
+        "fecha": "2025-07-30",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "3454",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "733898",
+        "fecha": "2025-08-02",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "17317",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "736515",
+        "fecha": "2025-08-07",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "3454",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "733910",
+        "fecha": "2025-08-11",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "6214",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733918",
+        "fecha": "2025-08-16",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "4774",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "754533",
+        "fecha": "2025-08-21",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "4875",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "733928",
+        "fecha": "2025-08-25",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "3459",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733944",
+        "fecha": "2025-08-30",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "18428",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "401858552",
+        "fecha": "2026-02-24",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "13143",
+        "competicion": "bra.copa_do_brazil"
+      }
+    ]
+  },
+  "v3|131677|all": {
+    "fecha_cache": "2026-12-30T11:33:39.560245",
+    "historial": [
+      {
+        "id": "401858698",
+        "fecha": "2026-02-18",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "131678",
+        "competicion": "bra.copa_do_brazil"
+      }
+    ]
+  },
+  "v3|17317|all": {
+    "fecha_cache": "2026-12-30T11:33:40.136809",
+    "historial": [
+      {
+        "id": "732323",
+        "fecha": "2025-02-28",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "4773",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "733745",
+        "fecha": "2025-03-12",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "130868",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "733760",
+        "fecha": "2025-04-12",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "4875",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733775",
+        "fecha": "2025-04-19",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "7633",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733778",
+        "fecha": "2025-04-27",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "9965",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "735284",
+        "fecha": "2025-05-01",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "819",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "733787",
+        "fecha": "2025-05-04",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "3448",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733805",
+        "fecha": "2025-05-11",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "18958",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733811",
+        "fecha": "2025-05-18",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "17715",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "735294",
+        "fecha": "2025-05-22",
+        "goles_favor": 2,
+        "goles_contra": 4,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "819",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "733818",
+        "fecha": "2025-05-25",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "20896",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733833",
+        "fecha": "2025-06-01",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "3461",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733838",
+        "fecha": "2025-06-14",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "17131",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733852",
+        "fecha": "2025-06-30",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "6214",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733864",
+        "fecha": "2025-07-07",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "11268",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733875",
+        "fecha": "2025-07-13",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "17333",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733883",
+        "fecha": "2025-07-19",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "4774",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733887",
+        "fecha": "2025-07-28",
+        "goles_favor": 1,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "18428",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733898",
+        "fecha": "2025-08-02",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "7531",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733915",
+        "fecha": "2025-08-09",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "3459",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733922",
+        "fecha": "2025-08-18",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "4935",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733927",
+        "fecha": "2025-08-24",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "17339",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733945",
+        "fecha": "2025-08-30",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "18424",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "401858556",
+        "fecha": "2026-02-26",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "15559",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "401864999",
+        "fecha": "2026-03-25",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "3457",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865009",
+        "fecha": "2026-03-29",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "6196",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865015",
+        "fecha": "2026-04-08",
+        "goles_favor": 0,
+        "goles_contra": 2,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "15561",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865025",
+        "fecha": "2026-04-22",
+        "goles_favor": 3,
+        "goles_contra": 3,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "6214",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865031",
+        "fecha": "2026-04-30",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "21401",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401939380",
+        "fecha": "2026-12-23",
+        "goles_favor": 1,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "134207",
+        "competicion": "club.friendly"
+      }
+    ]
+  },
+  "v3|19961|all": {
+    "fecha_cache": "2026-12-30T11:33:40.560631",
+    "historial": [
+      {
+        "id": "732327",
+        "fecha": "2025-02-19",
+        "goles_favor": 0,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7633",
+        "competicion": "bra.copa_do_brazil"
+      }
+    ]
+  },
+  "v3|6277|all": {
+    "fecha_cache": "2026-12-30T11:33:51.459791",
+    "historial": [
+      {
+        "id": "401858702",
+        "fecha": "2026-02-18",
+        "goles_favor": 2,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "131682",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "401858647",
+        "fecha": "2026-02-25",
+        "goles_favor": 2,
+        "goles_contra": 2,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "3395",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "401939213",
+        "fecha": "2026-12-19",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18399",
+        "competicion": "club.friendly"
+      }
+    ]
+  },
+  "v3|14688|all": {
+    "fecha_cache": "2026-12-30T11:33:52.000751",
+    "historial": []
+  },
+  "v3|9965|all": {
+    "fecha_cache": "2026-12-30T11:33:57.147445",
+    "historial": [
+      {
+        "id": "732319",
+        "fecha": "2025-02-21",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "4787",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "733761",
+        "fecha": "2025-04-13",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "11268",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733770",
+        "fecha": "2025-04-21",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7531",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733778",
+        "fecha": "2025-04-27",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "17317",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733795",
+        "fecha": "2025-05-03",
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "4774",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733804",
+        "fecha": "2025-05-10",
+        "goles_favor": 1,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "18428",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733810",
+        "fecha": "2025-05-19",
+        "goles_favor": 3,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "18424",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733821",
+        "fecha": "2025-05-24",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "17333",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733827",
+        "fecha": "2025-05-31",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "7633",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733845",
+        "fecha": "2025-06-14",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "3459",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733847",
+        "fecha": "2025-06-29",
+        "goles_favor": 0,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "4935",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733866",
+        "fecha": "2025-07-05",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "4875",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733876",
+        "fecha": "2025-07-12",
+        "goles_favor": 2,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "17339",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733877",
+        "fecha": "2025-07-19",
+        "goles_favor": 3,
+        "goles_contra": 3,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "17715",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733893",
+        "fecha": "2025-07-26",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "18958",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733905",
+        "fecha": "2025-08-02",
+        "goles_favor": 0,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "3461",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733914",
+        "fecha": "2025-08-09",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "17131",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733920",
+        "fecha": "2025-08-16",
+        "goles_favor": 3,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "3448",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733930",
+        "fecha": "2025-08-24",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "20896",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "733937",
+        "fecha": "2025-08-30",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "6214",
+        "competicion": "bra.3"
+      },
+      {
+        "id": "401858652",
+        "fecha": "2026-02-25",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "4786",
+        "competicion": "bra.copa_do_brazil"
+      },
+      {
+        "id": "401864996",
+        "fecha": "2026-03-25",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "E",
+        "rival_id": "9969",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865008",
+        "fecha": "2026-03-29",
+        "goles_favor": 0,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "7635",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865011",
+        "fecha": "2026-04-07",
+        "goles_favor": 3,
+        "goles_contra": 0,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "7634",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865030",
+        "fecha": "2026-04-16",
+        "goles_favor": 3,
+        "goles_contra": 1,
+        "es_local": false,
+        "resultado": "V",
+        "rival_id": "6195",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401865032",
+        "fecha": "2026-04-30",
+        "goles_favor": 4,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "21901",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401871108",
+        "fecha": "2026-05-06",
+        "goles_favor": 4,
+        "goles_contra": 0,
+        "es_local": true,
+        "resultado": "V",
+        "rival_id": "18191",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401871833",
+        "fecha": "2026-05-21",
+        "goles_favor": 2,
+        "goles_contra": 6,
+        "es_local": false,
+        "resultado": "D",
+        "rival_id": "3457",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401871835",
+        "fecha": "2026-05-28",
+        "goles_favor": 3,
+        "goles_contra": 4,
+        "es_local": true,
+        "resultado": "D",
+        "rival_id": "3457",
+        "competicion": "bra.copa_do_nordeste"
+      },
+      {
+        "id": "401939315",
+        "fecha": "2026-12-18",
+        "goles_favor": 1,
+        "goles_contra": 1,
+        "es_local": true,
+        "resultado": "E",
+        "rival_id": "20896",
+        "competicion": "club.friendly"
+      }
+    ]
+  },
+  "v3|7509|all": {
+    "fecha_cache": "2026-12-30T11:33:57.659414",
+    "historial": []
   }
 }
